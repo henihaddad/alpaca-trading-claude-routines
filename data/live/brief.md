@@ -1,198 +1,197 @@
-# Signal brief — 2026-12-01 02:59 UTC
+# Signal brief — 2026-12-02 11:10 UTC
 
 Attention = mentions in the last 24h vs the previous 72h (per source). z24 = sum of hourly z-scores over 24h.
 Tilt = (bullish - bearish) / mentions, from Stocktwits labels and keyword sentiment. Catalysts = tagged headline types.
 
 Mentions and the ratio exclude Stocktwits (its history is too short for a baseline); tilt includes it. geo share = geopolitics share of catalyst tags.
 
-Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 37 symbols with activity, plus held positions.
+Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 50 symbols with activity, plus held positions.
 
 | symbol | 24h mentions | vs prior 72h avg/day | z24 | tilt | catalysts (24h) | geo share | score |
 |---|---|---|---|---|---|---|---|
-| QQQ | 55 (+1847 stocktwits) | 3.6x | +68.7 | +0.14 | fed:53, macro_data:47, geopolitics:34, earnings:25 | 18% | 14.4 |
-| SPY | 50 (+2397 stocktwits) | 2.6x | +45.5 | +0.11 | fed:61, macro_data:50, geopolitics:42, earnings:23 | 20% | 10.2 |
-| NVDA | 42 (+2006 stocktwits) | 2.5x | +84.8 | +0.30 | geopolitics:70, policy:68, earnings:40, fed:17 | 32% | 9.3 |
-| BTC/USD | 113 (+1827 stocktwits) | 1.5x | +58.3 | +0.09 | flows:21, fed:17, price_level:17, geopolitics:14 | 16% | 7.2 |
-| AAPL | 9 (+72 stocktwits) | 2.5x | +11.0 | +0.05 | earnings:1 | 0% | 5.7 |
-| COIN | 13 (+32 stocktwits) | 1.4x | +11.9 | +0.02 | fed:1, flows:1 | 0% | 3.8 |
-| GOOGL | 6 (+89 stocktwits) | 1.6x | +32.8 | +0.20 | earnings:3, geopolitics:3, policy:1, fed:1 | 38% | 3.2 |
-| ETH/USD | 7 (+188 stocktwits) | 1.4x | +16.4 | +0.09 | flows:6, earnings:2, macro_data:1, fed:1 | 8% | 2.9 |
-| MSTR | 9 (+173 stocktwits) | n/a (no baseline) | +66.5 | -0.07 | price_level:3, fed:1, flows:1, geopolitics:1 | 17% | 2.3 |
-| HOOD | 9 (+27 stocktwits) | n/a (no baseline) | +0.0 | +0.11 | policy:1, geopolitics:1 | 50% | 2.3 |
-| TSLA | 7 (+1108 stocktwits) | 1.0x | +13.9 | +0.17 | earnings:25, geopolitics:21, price_level:8, policy:7 | 31% | 2.0 |
-| AMZN | 6 (+33 stocktwits) | n/a (no baseline) | -0.3 | +0.21 | geopolitics:3, earnings:2, macro_data:1 | 50% | 1.9 |
-| XRP/USD | 6 (+15 stocktwits) | n/a (no baseline) | +41.9 | +0.10 | flows:2, macro_data:1, policy:1 | 0% | 1.9 |
-| MSFT | 4 (+29 stocktwits) | n/a (no baseline) | +12.6 | +0.15 | flows:1, geopolitics:1 | 50% | 1.6 |
-| DIA | 3 (+71 stocktwits) | n/a (no baseline) | +0.0 | +0.01 | fed:6, macro_data:4, earnings:3, policy:2 | 12% | 1.4 |
-| GS | 3 (+4 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 1.4 |
-| INTC | 3 (+21 stocktwits) | n/a (no baseline) | +0.0 | +0.33 | geopolitics:1, earnings:1, policy:1 | 33% | 1.4 |
-| JPM | 2 (+8 stocktwits) | n/a (no baseline) | +0.0 | +0.10 | - | 0% | 1.1 |
-| MS | 2 (+9 stocktwits) | n/a (no baseline) | +0.0 | +0.36 | geopolitics:1, fed:1 | 50% | 1.1 |
-| NFLX | 2 (+13 stocktwits) | n/a (no baseline) | +0.0 | -0.33 | policy:1, flows:1 | 0% | 1.1 |
-
-### QQQ — most-engaged items, last 24h
-- [polymarket, 1961751] Will the Fed increase interest rates by 25 bps after the December 2026 meeting?
-- [polymarket, 1953221] Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?
-- [polymarket, 1263742] Will there be no change in Fed interest rates after the December 2026 meeting?
-- [polymarket, 847019] Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?
-- [polymarket, 728028] Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?
-
-### SPY — most-engaged items, last 24h
-- [polymarket, 1961751] Will the Fed increase interest rates by 25 bps after the December 2026 meeting?
-- [polymarket, 1953221] Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?
-- [polymarket, 1263742] Will there be no change in Fed interest rates after the December 2026 meeting?
-- [polymarket, 847019] Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?
-- [polymarket, 728028] Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?
+| NVDA | 101 (+2082 stocktwits) | 3.8x | +72.9 | +0.16 | geopolitics:115, policy:76, earnings:42, fed:16 | 44% | 17.7 |
+| AMZN | 16 (+46 stocktwits) | 5.3x | -2.5 | +0.18 | geopolitics:2, earnings:2, policy:1, price_level:1 | 33% | 15.1 |
+| GOOGL | 13 (+43 stocktwits) | 3.0x | +38.0 | +0.34 | fed:1, price_level:1, flows:1, earnings:1 | 20% | 7.9 |
+| COIN | 17 (+17 stocktwits) | 2.5x | +10.6 | +0.06 | flows:1, fed:1 | 0% | 7.4 |
+| BTC/USD | 111 (+1078 stocktwits) | 1.4x | +38.8 | +0.20 | geopolitics:12, fed:10, flows:8, earnings:7 | 23% | 6.6 |
+| SPY | 41 (+2381 stocktwits) | 1.6x | +21.5 | +0.12 | geopolitics:69, fed:40, policy:39, earnings:36 | 30% | 6.1 |
+| QQQ | 38 (+1891 stocktwits) | 1.5x | +20.3 | +0.15 | geopolitics:41, fed:37, earnings:32, macro_data:28 | 23% | 5.4 |
+| BRK.B | 108 (+257 stocktwits) | n/a (no baseline) | +0.0 | +0.07 | earnings:2, geopolitics:2, macro_data:1 | 40% | 4.7 |
+| ETH/USD | 9 (+185 stocktwits) | 1.7x | +25.6 | +0.23 | flows:3, fed:3, geopolitics:2, macro_data:1 | 22% | 3.9 |
+| ORCL | 22 (+39 stocktwits) | n/a (no baseline) | +0.0 | +0.15 | earnings:1, policy:1 | 0% | 3.1 |
+| MRVL | 6 (+67 stocktwits) | n/a (no baseline) | +0.0 | -0.08 | earnings:21, fed:4, macro_data:1, policy:1 | 4% | 1.9 |
+| AMD | 4 (+160 stocktwits) | n/a (no baseline) | -0.6 | +0.32 | geopolitics:6, earnings:4, policy:4, price_level:2 | 33% | 1.6 |
+| BLK | 3 (+2 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | earnings:1 | 0% | 1.4 |
+| V | 3 (+1 stocktwits) | n/a (no baseline) | +0.0 | +0.25 | - | 0% | 1.4 |
+| MSTR | 3 (+86 stocktwits) | 1.0x | +6.0 | +0.27 | flows:3, fed:2, macro_data:1, earnings:1 | 0% | 1.4 |
+| MU | 3 (+119 stocktwits) | n/a (no baseline) | +3.8 | +0.32 | earnings:8, geopolitics:4, policy:2, fed:1 | 25% | 1.4 |
+| BABA | 3 (+4 stocktwits) | n/a (no baseline) | +0.0 | +0.29 | geopolitics:2 | 100% | 1.4 |
+| XRP/USD | 3 (+26 stocktwits) | 1.0x | +7.5 | +0.55 | - | 0% | 1.4 |
+| AAPL | 3 (+55 stocktwits) | 0.9x | -5.0 | +0.07 | earnings:2, policy:1 | 0% | 1.2 |
+| CRM | 2 (+7 stocktwits) | n/a (no baseline) | +0.0 | +0.11 | earnings:2 | 0% | 1.1 |
 
 ### NVDA — most-engaged items, last 24h
-- [telegram, 61800] JUST IN: Nvidia $NVDA considers replacing current board members.  📰 https://watcherguru.com  @WatcherGuru
-- [telegram, 57900] JUST IN: 🇮🇱 Nvidia $NVDA announces massive AI infrastructure expansion in Israel, deploying over 200,000 GPUs by 2030.  📰 https://watcherguru.com  @WatcherGuru
-- [telegram, 37400] NEW - NVIDIA is launching a massive AI infrastructure buildout in Israel, deploying more than 200,000 of its most advanced Blackwell and Rubin GPUs across new A
-- [reddit, 5598] Nvidia is considering replacing of board members after the Jensen Huang Drama
-- [reddit, 2931] NVIDIA and Partners to Deploy 200,000 GPUs in Israel through 2030
-
-### BTC/USD — most-engaged items, last 24h
-- [polymarket, 1609624] Will Bitcoin dip to $50,000 by December 31, 2026?
-- [polymarket, 230229] Will Bitcoin dip to $55,000 in November?
-- [polymarket, 169320] Will Bitcoin reach $62,500 in November?
-- [polymarket, 159473] Will Bitcoin dip to $45,000 by December 31, 2026?
-- [polymarket, 140776] Will Bitcoin dip to $55,000 on November 30?
-
-### AAPL — most-engaged items, last 24h
-- [hackernews, 902] Ask HN: Apple suspended my dev account 69 days ago and no human will respond I&#x27;m an independent iOS developer. On September 22, 2026, 44 minutes after an u
-- [telegram, 379] Apple announces all-new (Red) collection. $AAPL|FJ
-- [telegram, 377] Apple announces all-new (RED) collection; HomePod mini 2 (RED) at $149, Apple Watch Series 12 (RED) from $699, AirPods Max 2 (RED) from $549 in the US.|FJ
-- [telegram, 304] Apple partnerships expand access to news content in Siri AI responses. $AAPL|FJ
-- [telegram, 303] Apple: Partnerships allow Siri AI to reference broad set of up-to-date news sources. $AAPL|FJ
-
-### COIN — most-engaged items, last 24h
-- [telegram, 6440] 🚨 🚨 🚨  866 $BTC (51,626,432 USD) transferred from Coinbase Institutional to unknown wallet Details
-- [telegram, 6260] 🚨 🚨 🚨  866 $BTC (51,282,372 USD) transferred from Coinbase Institutional to unknown wallet Details
-- [telegram, 5850] 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨  4,500 $BTC (267,156,136 USD) transferred from Coinbase Institutional to unknown wallet Details
-- [telegram, 5840] 🚨 🚨 🚨 🚨  1,618 $BTC (95,375,992 USD) transferred from unknown wallet to Coinbase Institutional Details
-- [telegram, 5770] 🚨 🚨 🚨 🚨 🚨 🚨 🚨  2,900 $BTC (171,832,057 USD) transferred from unknown wallet to Coinbase Institutional Details
-
-### GOOGL — most-engaged items, last 24h
-- [telegram, 258] Google: Can keep history on, opt out of training generative AI. $GOOGL|FJ
-- [telegram, 258] Google introduces search setting to give more control over data. $GOOGL|FJ
-- [reddit, 14] Une simple déclaration de l’Iran pourrait-elle faire trembler les marchés dès demain ? L’Iran aurait menacé de cibler des data centers américains liés à l’intel
-- [stocktwits, 11] $VKTX $NVDA $GOOGL $NLS.X  Alert!!!!!
-- [stocktwits, 10] $NLST         Three things are now coming together. Samsung&#39;s substantial licensing agreement. Micron&#39;s $600 million, five-year licensing agreement. Nas
-
-### ETH/USD — most-engaged items, last 24h
-- [polymarket, 102241] Will Ethereum reach $2,700 in November?
-- [telegram, 2190] Spot Bitcoin ETFs Record $1.643 Billion in Weekly Net Outflows, Marking Fifth Consecutive Week of Outflows  From November 23 to November 27 (ET), U.S. spot Bitc
-- [telegram, 1970] BitMine Adds 7,640 ETH, Holdings Reach 6.09M and 4.98% of Supply  BitMine said it acquired 7,640 ETH over the past week, bringing total holdings to 6,093,204 ET
-- [telegram, 553] Bybit Omits USDe Reserve Data in Latest Report as User Bitcoin Holdings Rise 13.56%  Bybit released its 42nd proof-of-reserves report, with a November 24 snapsh
-- [stocktwits, 7] $BTC.X $ETH.X $BMNR $APLD $RGTI
-
-### MSTR — most-engaged items, last 24h
-- [telegram, 76400] JUST IN: Michael Saylor's 'Strategy' buys 1,195 Bitcoin worth $71 million.  📰 https://watcherguru.com  @WatcherGuru
-- [telegram, 4670] JUST IN: 🟠 Michael Saylor’s Strategy $MSTR just bought an additional 1195 #Bitcoin and now holds a total of 852,500 BTC. 🔥  🔸Bitcoin 100 Ranking: 1🏆🔸  Source: h
-- [telegram, 4000] JUST IN: 🟠 Bitcoin treasury giants Strategy $MSTR and Metaplanet $MPJPY are set to exit MSCI indexes today.  The two giants hold a combined 895,000 BTC worth ro
-- [telegram, 1990] Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC  Strategy purchased 1,195 BTC for $71.5 million at an average price of $59,842 between November 
-- [reddit, 129] Mstr is getting removed, what replaces it inside the nasdaq 100? I don’t quite understand what ‘removal’ means. Explain like I’m five, does the next guy just ta
-
-### HOOD — most-engaged items, last 24h
-- [telegram, 46000] JUST IN: Robinhood $HOOD to launch stock and ETF trading on weekends starting in January 2027.  📰 https://watcherguru.com  @WatcherGuru
-- [reddit, 156] Robinhood Plans January Launch of Weekend Trading $HOOD is aiming to allow users to trade stocks during weekends starting in January. Now we don't ever have to 
-- [reddit, 44] Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs * Robinhood already offers 24/5 trading (Sunday 8 p.m. ET through Friday 8 p.m. ET). * **Th
-- [reddit, 27] Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs
-- [stocktwits, 11] $HOOD uncoupling from $BTC.X, bullish.
-
-### TSLA — most-engaged items, last 24h
-- [telegram, 63600] JUST IN: 🇩🇪 Germany investigates claims that AI cracked RSA-2048 encryption used to secure global financial systems, following comments from Elon Musk.  📰 https
-- [telegram, 2130] SpaceX and Tesla Near All-Stock Merger That Could Create One of the Largest Corporate Bitcoin Treasuries  According to WSJ, SpaceX and Tesla are in advanced tal
-- [stocktwits, 20] $NVDA $QQQ $MSFT $TQQQ $TSLA  MOTHER of all SANTA CLAUS RALLIES to kick off tomorrow!
-- [stocktwits, 19] $SPY     PMI and ISM tomorrow    I feel we are getting chop until then    I&#39;ll see if we get maybe an EOD 0DTE trade here or on $TSLA etc    But for now I&#
-- [reddit, 19] TSLA annual meeting: exercise your voting right Likely won’t make any difference but it’s about sending a message to the corny board and musk.   Vote before 12/
+- [telegram, 67900] JUST IN: Nvidia $NVDA executive Kimberly Powell who had affair with CEO Jensen Huang is now on leave.  📰 https://watcherguru.com  @WatcherGuru
+- [telegram, 67300] JUST IN: 🇺🇸 Nvidia $NVDA CEO Jensen Huang says winning the global AI race is critical to US national security.  📰 https://watcherguru.com  @WatcherGuru
+- [telegram, 67000] JUST IN: Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027.  📰 https://watcherguru.com  @WatcherGuru
+- [telegram, 63700] JUST IN: 🇺🇸 Nvidia $NVDA CEO Jensen Huang tells President Trump he has two "unbelievable" chips coming.   📰 https://watcherguru.com  @WatcherGuru
+- [reddit, 5119] Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang
 
 ### AMZN — most-engaged items, last 24h
-- [telegram, 375] Amazon Connect to add agentic customer service features. $AMZN|FJ
-- [telegram, 303] Anthropic launches Mythos 5.2, Opus 5.5 in AWS GovCloud US. $ANT|FJ
-- [reddit, 14] Une simple déclaration de l’Iran pourrait-elle faire trembler les marchés dès demain ? L’Iran aurait menacé de cibler des data centers américains liés à l’intel
-- [stocktwits, 11] $NVDA new board meeting.   Everyone lived happily ever after:     $META $AMZN $TSLA $SPCX
-- [stocktwits, 10] $NUAI Soon to the Moon =&gt;$50 +++ Drop that tenant news 🚀🦾😇 $SPCX $AMZN $TSLA $MSFT
+- [telegram, 67000] JUST IN: Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027.  📰 https://watcherguru.com  @WatcherGuru
+- [reddit, 920] Coding Gets Cheaper as Amazon ($AMZN) Enters the AI Race With an Open-Weight Model Up to 85% Cheaper Than Claude Opus 5.5 Amazon unveiled Ergo today, a frontier
+- [telegram, 372] Amazon job cuts impact hundreds of white collar workers - source. $AMZN|FJ
+- [telegram, 372] Amazon confirms job cuts in stores, human resources units. $AMZN|FJ
+- [telegram, 365] Amazon introduces Amazon Ergo, a frontier open-weights al model for software engineering & agentic workflows. Ergo priced at $1 per mln input tokens, $3 per mln
+
+### GOOGL — most-engaged items, last 24h
+- [telegram, 1420] Bitcoin DeFi TVL Drops 83.69% from $8.59B to ~$1.4B Since Oct. 2025  According to Bitcoin News, Bitcoin’s Layer 2 (L2) and sidechain sector continues to contrac
+- [telegram, 446] Google is introducing our new open model CellGemma. $GOOGL|FJ
+- [telegram, 412] Waymo selects AMD to power autonomous driving compute at scale $AMD|FJ
+- [telegram, 390] Google's Vahdat: We feel good about 2026; we're now making decisions for 2028 and 2029. $GOOGL|FJ
+- [telegram, 368] Google chief technologist for AI infrastructure Vahdat: Continuing to invest at the highest levels $GOOGL|FJ
+
+### COIN — most-engaged items, last 24h
+- [telegram, 7720] 🚨 🚨 🚨  1,157 $BTC (70,338,895 USD) transferred from unknown wallet to #Coinbase Details
+- [telegram, 7570] 🚨 🚨 🚨 🚨 🚨 🚨 🚨  2,622 $BTC (159,515,272 USD) transferred from Coinbase Institutional to unknown new wallet Details
+- [telegram, 7420] 🚨 🚨 🚨  42,880 $ETH (72,388,575 USD) transferred from Coinbase Institutional to unknown new wallet Details
+- [telegram, 7230] 🚨 🚨 🚨 🚨  1,534 $BTC (93,474,325 USD) transferred from unknown wallet to Coinbase Institutional Details
+- [telegram, 6910] 🚨 🚨 🚨 🚨 🚨  1,923 $BTC (117,479,926 USD) transferred from Coinbase Institutional to unknown wallet Details
+
+### BTC/USD — most-engaged items, last 24h
+- [polymarket, 204815] Will Bitcoin dip to $55,000 by December 31, 2026?
+- [polymarket, 142058] Will Bitcoin dip to $50,000 by December 31, 2026?
+- [polymarket, 96711] Will the price of Bitcoin be above $58,000 on December 2?
+- [polymarket, 88424] Will Bitcoin reach $70,000 November 30-December 6?
+- [polymarket, 81007] Will Bitcoin dip to $25,000 by December 31, 2026?
+
+### SPY — most-engaged items, last 24h
+- [polymarket, 1903824] Will the Fed increase interest rates by 25 bps after the December 2026 meeting?
+- [polymarket, 1718024] Will there be no change in Fed interest rates after the December 2026 meeting?
+- [polymarket, 1666583] Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?
+- [polymarket, 1015762] Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?
+- [polymarket, 671720] Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?
+
+### QQQ — most-engaged items, last 24h
+- [polymarket, 1903824] Will the Fed increase interest rates by 25 bps after the December 2026 meeting?
+- [polymarket, 1718024] Will there be no change in Fed interest rates after the December 2026 meeting?
+- [polymarket, 1666583] Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?
+- [polymarket, 1015762] Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?
+- [polymarket, 671720] Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?
+
+### BRK.B — most-engaged items, last 24h
+- [telegram, 136000] BREAKING: Berkshire Hathaway announces Billionaire Warren Buffett has died at 96.  📰 Details   @WatcherGuru
+- [telegram, 70800] Today, Warren Buffett passed away at age 96.  Berkshire Hathaway $BRK was worth about $18 million when he took control in 1965.  Over 60 years later, it's now w
+- [reddit, 65523] Warren Buffett, the billionaire sage of investing, dies at age 96
+- [telegram, 54800] JUST IN: JPMorgan CEO Jamie Dimon says he has "extraordinary" respect for Warren Buffett following news of his death.  "He taught us so much."  📰 https://watche
+- [telegram, 26000] JUST IN - U.S. billionaire investor and philanthropist Warren Buffett has died aged 96.  Read here: https://www.disclose.tv/id/kfnaw77wim/  @disclosetv
+
+### ETH/USD — most-engaged items, last 24h
+- [telegram, 7420] 🚨 🚨 🚨  42,880 $ETH (72,388,575 USD) transferred from Coinbase Institutional to unknown new wallet Details
+- [telegram, 3740] Leveraged funds have cut their net shorts in CME Bitcoin and Ether futures by 96% and 93% from their records as the futures premium faded, so the basis trade ha
+- [telegram, 2220] Coinbase: Anthropic’s New Quantum Algorithm Does Not Affect Bitcoin or Ethereum Digital Signatures  Coinbase said Anthropic’s latest quantum computing research 
+- [telegram, 773] Coinbase: What Anthropic’s Quantum research means for crypto is findings do not affect Bitcoin or Ethereum signatures $ANT|FJ
+- [telegram, 476] Upbit to List MEME2 in KRW and USDT Markets  According to an official announcement, South Korea’s largest crypto exchange, Upbit, will list MEME2 in its KRW and
+
+### ORCL — most-engaged items, last 24h
+- [reddit, 211] Warren Buffett, legendary investor is no more. Thank you for all the investing lessons. Warren Buffett, the lovable tycoon and philanthropist who became one of 
+- [stocktwits, 18] $BRK.B $QQQ $SPY $NVDA $TSLA  goodbye to Oracle of Omaha.  u will be missed
+- [reddit, 18] So someone can post the F-Slur in their post but copypasta is against the rules? 🚨🚨 BREAKING NEWS 🚨🚨 WARREN BUFFETT HAS FINALLY PULLED OUT 😩🍆💦 OF THE STOCK MARK
+- [reddit, 15] Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96 Warren buffet dies.
+- [stocktwits, 11] $ORCL $NVDA $TSLA $SPCX  Oracle of Omaha Warrent Buffet passed away.   His last words were: Buy... Oracle.. go all in.
+
+### MRVL — most-engaged items, last 24h
+- [telegram, 335] $MRVL Marvell Technology Q3 2026 Earnings  Adj. EPS $1.11, est. $1.11 Net rev. $3.16B, est. $3.16B Sees Q4 net rev. about $3.90B, est. $3.75B|FJ
+- [reddit, 31] We made it through November. What are we expecting from December? November is officially behind us, and it wasn't exactly a great month for the major indexes. S
+- [reddit, 29] MRVL raises its outlook again, drops about 5% after hours I've owned Marvell for about a year now, and today's earnings left me with a rather interesting questi
+- [stocktwits, 13] $BRK.B You can rest now Warren. Thank You for all the knowledge You Blessed all of us with. $SPY $TSLA $NVDA $MRVL 🙏🏾
+- [stocktwits, 10] $AVGO $CRDO $MRVL $NVDA mass report this clown for spreading lies. Thank you. Earnings weren’t terrible he is gaslighting you
+
+### AMD — most-engaged items, last 24h
+- [telegram, 412] Waymo selects AMD to power autonomous driving compute at scale $AMD|FJ
+- [telegram, 348] AMD and Waymo in multiyear embedded compute pact $AMD|FJ
+- [reddit, 23] I’d rather own AMD over NVDA (next 5 years) I still think there are good reasons for Nvidia's $NDA growth to slow, even with Jensen back, and for AMD's $AMD to 
+- [stocktwits, 18] $NVDA $AMD $MU $SKHY $SMCI     You&#39;re only going to get so many opportunities to buy when the bottom is in. What are you waiting for?
+- [stocktwits, 14] $NVDA  $AMD  $TSLA  $PLTR     “Holy, holy, holy is the Lord God, the Almighty— the one who always was, who is, and who is still to come.”    Repent.
+
+### BLK — most-engaged items, last 24h
+- [telegram, 359] Blackrock investment institute goes underweight euro area government bonds on lingering fiscal concerns, uncertain political backdrop.|FJ
+- [telegram, 351] BlackRock Investment Institute moves to tactical overweight on US equities in 2027 outlook, says US companies' ability to adopt AI quickly can broaden earnings 
+- [reddit, 15] Automated Retirement Fund vs. Financial Advisor? Is the change worth it? Have a 401K with a previous employer with a fairly substantive amount sitting in a Fide
+- [stocktwits, 1] $TSLA  ​$SPY  $XPEV Criminal shorting by Kenneth Griffin at Citadel and Larry Fink at Blackrock $BLK  mean super cheap shares for us! Record breaking deliveries
+- [stocktwits, 0] • US spot $BTC.X ETFs lost $423.5M on Monday, a 9th straight outflow day; November&#39;s total hit a record $6.2B, with BlackRock&#39;s IBIT accounting for $410
+
+### V — most-engaged items, last 24h
+- [telegram, 68200] JUST IN: Visa says criminals are increasingly using AI to commit fraud and third-party cyberattacks. worldwide.  @WatcherGuru
+- [telegram, 394] UK Payment Systems Regulator: We found evidence that MasterCard and Visa’s UK margins may be higher than expected in a competitive market. $MA $V|FJ
+- [reddit, 38] What superinvestors bought in Q3 is down 15%. What they sold is up 2% I analysed 13Fs for Q3 and established which stocks 49 famous fund managers (including Buf
+- [stocktwits, 0] $BTC.X V for Visa. Or Victory you hear? 😏
+
+### MSTR — most-engaged items, last 24h
+- [stocktwits, 9] $MSTR expect $300 by January when BTC hits 80k-90k. $BTC.X
+- [stocktwits, 8] HOLD!!! BUY BUY BUY!!! Squeeze!!!   $BMNR $BTC.X $DOGE.X $ETH.X $MSTR
+- [stocktwits, 8] $BTC.X $MSTR $BRK.B $SPY R.I.P Legend
+- [stocktwits, 7] $BTC.X $MSTR https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B0RF:0-dollar-set-for-strongest-month-since-july-2025-with-us-data-ai-trade-in-focus/
+- [stocktwits, 7] $BTC.X $MSTR $BMNR $BITO     wasn&#39;t this shite supposed to be 1 million by now ???
+
+### MU — most-engaged items, last 24h
+- [stocktwits, 18] $NVDA $AMD $MU $SKHY $SMCI     You&#39;re only going to get so many opportunities to buy when the bottom is in. What are you waiting for?
+- [stocktwits, 17] $NLST at  $NVDA $QQQ $SKHY  $MU  tomorrow Netlist is listed back on the nasdaq with 147% quarterly revenue growth yoy and close to 350  million in the bank  wit
+- [stocktwits, 16] $NBIS $CRWV $NVDA $MU  Thank you legend 🙏🏻
+- [reddit, 15] Netlist (NLST) uplists to Nasdaq. A lot of favorable tailwinds lately including partnering with Samsung and winning patent lawsuits. To add:  **-** Settled long
+- [stocktwits, 12] $SPY $QQQ $BRK.B $NVDA $MU RIP TO THE GOAT! GREAT INVESTOR AND GREAT MAN! TAUGHT US ALL MANY LESSONS!
+
+### BABA — most-engaged items, last 24h
+- [reddit, 371] Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose [https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html](https://
+- [telegram, 319] Alibaba, Bytedance also redirect part of Nvidia chip budgets to local alternatives: sources|FJ
+- [stocktwits, 4] $CRWV   This stock has got issues. Too much debt.   If you want an amazing company in Healthcare and AI, buy $TEM     It is one of the few companies in the worl
+- [stocktwits, 3] $NVDA $BABA $CRWV $TLSA $CMPS   I love it.   I finally found the real Slim Shady!  Please STAND UP   Please STAND UP Please STAND UP
+- [stocktwits, 2] $SPY $QQQ $NVDA $SMH $SOXX &gt;  • The Megaspeed Pipeline:   Singapore-based Megaspeed (formerly led by Alice Huang) bought $4.6 billion worth of Nvidia gear be
 
 ### XRP/USD — most-engaged items, last 24h
-- [telegram, 82200] JUST IN: Ripple's lending system secures enough votes to add interest payments to the XRP Ledger.  📰 https://watcherguru.com  @WatcherGuru
-- [telegram, 66000] JUST IN: Ripple's $RLUSD stablecoin now ranks among the top three US dollar-backed crypto stablecoins globally.  @WatcherGuru
-- [telegram, 7600] 📉 📉 📉 XRP Falls 24.7% in November, Nearing Its Worst Monthly Loss as Spot ETF Inflows Return Read Analysis
-- [telegram, 1950] 🔓 🔓 🔓 🔓 🔓 🔓 🔓 🔓 🔓 🔓  400,000,000 $XRP (377,637,686 USD) unlocked at #Ripple Details
-- [telegram, 1950] 🔓 🔓 🔓 🔓 🔓 🔓 🔓 🔓 🔓 🔓  300,000,000 $XRP (283,228,264 USD) unlocked at #Ripple Details
+- [telegram, 67300] JUST IN: 🇯🇵 Fintertech becomes Japan's first registered lender to offer XRP-backed yen loans.  📰 https://watcherguru.com  @WatcherGuru
+- [telegram, 7900] 🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒  300,000,000 $XRP (287,932,908 USD) locked in escrow at #Ripple Details
+- [telegram, 7820] 🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒 🔒  400,000,000 $XRP (383,899,187 USD) locked in escrow at #Ripple Details
+- [stocktwits, 15] $QNT.X $ZEC.X $XRP.X $BTC.X $HYPE.X    Quant is the Future of Finance 🏦
+- [stocktwits, 6] $BTC.X $XRP.X $SOL.X These are the only 3 cryptos that have NOT touched 2022 bear market price lows.  Every other crypto has gone back to test the lows.  $ETH.X
 
-### MSFT — most-engaged items, last 24h
-- [telegram, 124] Microsoft: some users in the US might experience mail flow delays in Outlook|FJ
-- [telegram, 60] Microsoft on Outlook issue in US: service restored to healthy state and problem resolved|FJ
-- [stocktwits, 20] $NVDA $QQQ $MSFT $TQQQ $TSLA  MOTHER of all SANTA CLAUS RALLIES to kick off tomorrow!
-- [reddit, 14] Une simple déclaration de l’Iran pourrait-elle faire trembler les marchés dès demain ? L’Iran aurait menacé de cibler des data centers américains liés à l’intel
-- [stocktwits, 10] $NUAI Soon to the Moon =&gt;$50 +++ Drop that tenant news 🚀🦾😇 $SPCX $AMZN $TSLA $MSFT
+### AAPL — most-engaged items, last 24h
+- [reddit, 35] Google will bury OpenAI and Anthropic in the AI race Title. Google actually makes money, they have a far superior model under wraps, they just want openai and a
+- [stocktwits, 21] You will continue to suffer if you have an emotional reaction to everything that is said to you. True power is sitting back and observing things with logic. Tru
+- [stocktwits, 20] $SPY If you ever wanted to know why retiring isnt the best thing to do if you love what you do  think Unlce Warren just showed you.  RIP Mr B,.. you&#39;ll be m
+- [stocktwits, 11] $BRK.A $MU $SPY $AAPL RIP.🪦 Teacher.🕊️
+- [stocktwits, 10] $NVDA Let&#39;s be realistic: No chip company can currently match NVIDIA&#39;s complete AI ecosystem.  Competitors can stop buying NVIDIA GPUs, invest billions,
 
-### DIA — most-engaged items, last 24h
-- [telegram, 164] S&P Dow Jones Indices: new sub-industry to be created for foundation model and platform providers in software industry|FJ
-- [telegram, 161] S&P Dow Jones Indices: Crypto-mining firms to shift from application software to internet services and infrastructure|FJ
-- [reddit, 26] What will be higher? At the end of 2027, what will be higher the Dow Jones or the value of 1 BTC
-- [stocktwits, 15] The most corrupt president in history: (Gotta give props where due, that is quite an accomplishment)  &quot;Trump-backed World Liberty had a $105 million crypto
-- [stocktwits, 9] Whenever the $TSLA and $SPCX bot army goes ballistic, ships about to go down.  $DIA $QQQ $SPY
-
-### GS — most-engaged items, last 24h
-- [telegram, 65300] JUST IN: 🇺🇸 $4 trillion Goldman Sachs says hedge funds are buying stocks again.  📰 https://watcherguru.com  @WatcherGuru
-- [telegram, 436] UBS raises Goldman Sachs to buy from neutral; raises target price to $1,010 from $1,000. $GS|FJ
-- [telegram, 303] UBS raises Goldman Sachs to buy from neutral; raises target price to $1010 from $1000. $GS|FJ
-- [stocktwits, 2] Monday&#39;s biggest analyst calls:    CLSA upgrades Tesla to outperform, PT to $520 from $400     UBS upgrades Goldman Sachs to buy, $1,010 PT    Morgan Stanle
-- [stocktwits, 1] $SPY Goldman Sachs data reported that hedge funds increased ETF short positions by 19 percentage points last week, one of the largest weekly increases in a deca
-
-### INTC — most-engaged items, last 24h
-- [telegram, 372] The US House Intel Committee has been dropped from the Jensen Huang hearing - Politico. $NVDA|FJ
-- [reddit, 33] SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report **SK Hynix (SKHY)** is reportedly finalizing plans to build its first U.
-- [stocktwits, 10] (R-L) House Speaker Mike Johnson on $NVDA  CEO Jensen Huang no longer meeting w/ the House Intel Committee tomorrow:    “The man only has so many hours on the h
-- [stocktwits, 7] $NVDA   Nvidia Announces New Chip Export Controls Ahead Of Huang’s Congressional Hearings This Week    Nvidia on Monday announced new export controls, including
-- [stocktwits, 5] $NVDA $SOXL $AMD $INTC $MU     Yes, Once clear out this week, $NVDA can join the semi rally for Christmas rally and next year full recovery
-
-### JPM — most-engaged items, last 24h
-- [reddit, 95] Michael Burry Says He Is Short Apple, JPMorgan and Other ‘Safe’ Stocks [https://www.asktraders.com/analysis/michael-burry-says-he-is-short-apple-jpmorgan-and-ot
-- [reddit, 5] Michael Burry Says He Is Short Apple, JPMorgan and Other ‘Safe’ Stocks [https://www.asktraders.com/analysis/michael-burry-says-he-is-short-apple-jpmorgan-and-ot
-- [stocktwits, 3] JPMorgan: “None of the 4 key indicators used to identify cycle peaks (inventory, capacity, lead times, &amp; long-term pricing) have signaled a top.”    $SOXS $
-- [stocktwits, 3] $MSTR good day for the preferred stocks, which outperformed commons.  Remember, the dividend tickers are backed by the underlying. They have no maturity date an
-- [stocktwits, 2] Buy crypto and self custody!!! 💎🤲  $BAC $BTC.X $C $JPM $WFC
-
-### MS — most-engaged items, last 24h
-- [reddit, 1564] Morgan Stanley says buy US stocks now, as the Fed won't hike rates as much as expected."We believe the next leg of the bull market is begin" Get ready for the n
-- [telegram, 350] Broadcom named Top Pick by Morgan Stanley. $AVGO|FJ
-- [stocktwits, 3] More Bad News for Nvidia: Broadcom Steals Morgan Stanley&#39;s Top Pick Crown   $NVDA $AVGO     https://www.benzinga.com/markets/tech/26/11/63709481/broadcom-to
-- [stocktwits, 2] Monday&#39;s biggest analyst calls:    CLSA upgrades Tesla to outperform, PT to $520 from $400     UBS upgrades Goldman Sachs to buy, $1,010 PT    Morgan Stanle
-- [stocktwits, 2] $TSLA $SPCX Reportedly in talks on an all-stock merger. Combined valuation around $3.4T. Announcement possibly December, could slip into 2027. Nothing signed. M
-
-### NFLX — most-engaged items, last 24h
-- [telegram, 456] Highlight Clip: CZ Accuses Netflix of Defamation, Seeks Legal Advice  CZ Accuses Netflix of Defamation, Seeks Legal Advice  On November 28, CZ was asked about N
-- [telegram, 378] Netflix hires former Warner duo to form a new film label. $NFLX|FJ
-- [stocktwits, 5] $NFLX $META $NVDA loaded huge , thanks for Christmas gift idiot shorties 😎😎🥸🥸🤓🤓
-- [stocktwits, 4] $EH biiiiig News and only marketcap of $150 million ✅🎉🎉🎉👌. Best evtol     https://www.themorning.lk/articles/HDymfJM2W0HyLTYKDOl0    $TSLA Best EV     $NVDA bes
-- [stocktwits, 3] $BTC.X $NFLX $NVDA $TSLA $XRP.X   Recap:  He can’t afford BTC, so he went all in on a sub dollar token that’s been around for 14 years. Saved everyone some time
+### CRM — most-engaged items, last 24h
+- [telegram, 359] Salesforce announced an expanded pact with Nvidia $NVDA $CRM|FJ
+- [telegram, 358] Salesforce and Nvidia to integrate Nemotron models in Foundry $NVDA|FJ
+- [stocktwits, 7] $MSFT $NOW $CRM software day tomorrow.   $SPY $QQQ
+- [stocktwits, 3] Because 90% of the post on ST are kids &amp; non Pros its fair to call others out on their trades, I do it all the time so we want to see Trade conf    I trade 
+- [stocktwits, 2] Salesforce (CRM) reports after the close tomorrow — here&#39;s what to watch:    $CRM $NVDA    https://factsheets.com/crm-salesforce-earnings-preview-fiscal-q3-
 
 ### Prediction markets (Polymarket, probability of YES)
-- 95% — Will the Fed increase interest rates by 25 bps after the December 2026 meeting?
-- 2% — Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?
-- 27% — Will Bitcoin dip to $50,000 by December 31, 2026?
-- 2% — Will there be no change in Fed interest rates after the December 2026 meeting?
-- 0% — Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?
+- 94% — Will the Fed increase interest rates by 25 bps after the December 2026 meeting?
+- 1% — Will there be no change in Fed interest rates after the December 2026 meeting?
+- 4% — Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?
 - 0% — Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?
+- 0% — Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?
+- 50% — Will Bitcoin dip to $55,000 by December 31, 2026?
+- 76% — Israel x Iran ceasefire continues through December 31?
+- 24% — Will Bitcoin dip to $50,000 by December 31, 2026?
+- 7% — US announces end of Iranian blockade by December 31, 2026?
+- 57% — Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- 3% — Will the U.S. invade Iran before 2027?
+- 4% — Iran leadership change by December 31, 2026?
+- 98% — Another Fed rate hike in 2026?
+- 93% — Will the price of Bitcoin be above $58,000 on December 2?
+- 1% — Will Bitcoin reach $70,000 November 30-December 6?
 - 100% — Israel x Iran ceasefire continues through November 30?
-- 0% — Will Bitcoin dip to $55,000 in November?
+- 1% — Will Bitcoin dip to $25,000 by December 31, 2026?
+- 3% — Will the price of Bitcoin be above $62,000 on December 2?
+- 8% — Will Bitcoin dip to $45,000 by December 31, 2026?
+- 0% — Will the price of Bitcoin be above $66,000 on December 2?
 - 86% — Israel x Iran ceasefire continues through December 15?
-- 1% — Will Bitcoin reach $62,500 in November?
-- 10% — Will Bitcoin dip to $45,000 by December 31, 2026?
-- 0% — Will Bitcoin dip to $55,000 on November 30?
-- 72% — Israel x Iran ceasefire continues through December 31?
-- 0% — Will Bitcoin dip to $57,500 in November?
-- 0% — Will Bitcoin dip to $56,000 on November 30?
-- 84% — US x Iran Effective Ceasefire by November 22?
-- 0% — Will Bitcoin dip to $54,000 on November 30?
-- 0% — Will Bitcoin dip to $57,000 on November 30?
-- 14% — Will Bitcoin reach $61,000 on November 30?
-- 6% — Will Bitcoin dip to $40,000 by December 31, 2026?
-- 0% — Will Ethereum reach $2,700 in November?
-- 4% — Will the U.S. invade Iran before 2027?
-- 13% — US announces end of Iranian blockade by December 31, 2026?
-- 3% — Will Bitcoin reach $90,000 by December 31, 2026?
-- 0% — Will Bitcoin dip to $52,500 in November?
+- 96% — US x Iran Effective Ceasefire by November 30?
+- 1% — Will the Iranian regime fall before 2027?
+- 12% — Will Bitcoin dip to $54,000 November 30-December 6?
+- 24% — Will Bitcoin dip to $56,000 November 30-December 6?

@@ -1,192 +1,177 @@
-# Signal brief — 2026-12-12 06:09 UTC
+# Signal brief — 2026-12-13 04:55 UTC
 
 Attention = mentions in the last 24h vs the previous 72h (per source). z24 = sum of hourly z-scores over 24h.
 Tilt = (bullish - bearish) / mentions, from Stocktwits labels and keyword sentiment. Catalysts = tagged headline types.
 
 Mentions and the ratio exclude Stocktwits (its history is too short for a baseline); tilt includes it. geo share = geopolitics share of catalyst tags.
 
-Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 30 symbols with activity, plus held positions.
+Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 25 symbols with activity, plus held positions.
 
 | symbol | 24h mentions | vs prior 72h avg/day | z24 | tilt | catalysts (24h) | geo share | score |
 |---|---|---|---|---|---|---|---|
-| QQQ | 101 (+1851 stocktwits) | 1.3x | +26.9 | +0.05 | fed:134, macro_data:62, earnings:26, geopolitics:23 | 8% | 6.1 |
-| SPY | 103 (+2232 stocktwits) | 1.3x | +20.3 | -0.05 | fed:163, macro_data:82, earnings:33, geopolitics:31 | 9% | 5.8 |
-| BTC/USD | 133 (+1201 stocktwits) | 0.8x | +24.3 | +0.17 | fed:14, flows:13, geopolitics:10, macro_data:9 | 16% | 3.8 |
-| GME | 4 (+34 stocktwits) | 1.1x | +10.1 | +0.05 | price_level:3, flows:1, policy:1 | 0% | 1.8 |
-| ETH/USD | 8 (+162 stocktwits) | 0.8x | +3.9 | +0.33 | policy:3, fed:3, geopolitics:3, flows:2 | 23% | 1.6 |
-| TSLA | 4 (+645 stocktwits) | 1.0x | +10.7 | +0.12 | earnings:9, geopolitics:7, fed:4, price_level:2 | 28% | 1.6 |
-| MSFT | 4 (+25 stocktwits) | 0.8x | +6.8 | +0.10 | macro_data:2, fed:1 | 0% | 1.3 |
-| VOO | 2 (+13 stocktwits) | n/a (no baseline) | +0.0 | +0.20 | fed:2, macro_data:1, geopolitics:1 | 25% | 1.1 |
-| DIA | 2 (+62 stocktwits) | n/a (no baseline) | +0.0 | -0.05 | fed:6, macro_data:4, geopolitics:2, price_level:2 | 12% | 1.1 |
-| BLK | 2 (+9 stocktwits) | n/a (no baseline) | +0.0 | +0.64 | flows:2 | 0% | 1.1 |
-| ORCL | 2 (+37 stocktwits) | n/a (no baseline) | +0.0 | +0.18 | earnings:13, fed:3, macro_data:3, price_level:2 | 0% | 1.1 |
-| MU | 2 (+96 stocktwits) | n/a (no baseline) | +11.8 | +0.41 | earnings:11, fed:2, policy:2, price_level:2 | 0% | 1.1 |
-| AAVE/USD | 2 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 1.1 |
-| XRP/USD | 2 (+30 stocktwits) | n/a (no baseline) | +17.2 | +0.38 | geopolitics:3, policy:2, flows:2 | 43% | 1.1 |
-| GOOGL | 4 (+84 stocktwits) | 0.5x | +6.6 | +0.03 | fed:4, earnings:4, geopolitics:3, policy:1 | 23% | 0.7 |
-| IWM | 1 (+61 stocktwits) | n/a (no baseline) | +0.0 | +0.10 | fed:3, price_level:2, macro_data:2, policy:2 | 9% | 0.7 |
-| AAPL | 1 (+42 stocktwits) | n/a (no baseline) | -2.5 | +0.14 | earnings:2, geopolitics:1, policy:1 | 25% | 0.7 |
-| AMD | 1 (+103 stocktwits) | n/a (no baseline) | -1.8 | +0.51 | earnings:4, fed:2, geopolitics:2, macro_data:1 | 22% | 0.7 |
-| COST | 1 (+3 stocktwits) | n/a (no baseline) | +0.0 | +0.25 | fed:1, policy:1, earnings:1 | 0% | 0.7 |
-| GS | 1 (+2 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | policy:1, earnings:1 | 0% | 0.7 |
-
-### QQQ — most-engaged items, last 24h
-- [polymarket, 286370] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- [polymarket, 238753] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 186971] Will there be no change in Fed interest rates after the January 2027 meeting?
-- [polymarket, 139136] Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
-- [polymarket, 105058] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
-
-### SPY — most-engaged items, last 24h
-- [polymarket, 286370] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- [polymarket, 238753] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 186971] Will there be no change in Fed interest rates after the January 2027 meeting?
-- [polymarket, 139136] Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
-- [polymarket, 105058] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
+| BTC/USD | 72 (+949 stocktwits) | 1.0x | +10.5 | +0.24 | flows:8, fed:8, macro_data:7, geopolitics:4 | 13% | 4.5 |
+| ORCL | 7 (+22 stocktwits) | n/a (no baseline) | -0.3 | -0.03 | earnings:7, fed:5, macro_data:2, policy:2 | 0% | 2.1 |
+| RKLB | 4 (+1 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 1.6 |
+| MSFT | 4 (+15 stocktwits) | 0.9x | +10.8 | +0.16 | fed:1, macro_data:1, policy:1 | 0% | 1.5 |
+| IREN | 3 (+6 stocktwits) | n/a (no baseline) | +0.0 | +0.22 | earnings:1, policy:1 | 0% | 1.4 |
+| BAC | 2 (+0 stocktwits) | n/a (no baseline) | +0.0 | -0.50 | - | 0% | 1.1 |
+| MU | 2 (+38 stocktwits) | n/a (no baseline) | +7.2 | +0.23 | fed:2, macro_data:2, earnings:2, geopolitics:1 | 14% | 1.1 |
+| NVDA | 14 (+785 stocktwits) | 0.3x | -7.2 | +0.22 | geopolitics:30, earnings:27, policy:22, fed:12 | 28% | 0.9 |
+| AMD | 1 (+15 stocktwits) | n/a (no baseline) | +3.4 | +0.06 | earnings:1 | 0% | 0.7 |
+| C | 1 (+1 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
+| COF | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
+| GM | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
+| GS | 1 (+3 stocktwits) | n/a (no baseline) | +0.0 | +0.25 | - | 0% | 0.7 |
+| INTC | 1 (+7 stocktwits) | n/a (no baseline) | +0.0 | -0.12 | geopolitics:1 | 100% | 0.7 |
+| META | 1 (+25 stocktwits) | n/a (no baseline) | +6.3 | +0.04 | earnings:2, geopolitics:1 | 33% | 0.7 |
+| MS | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
+| WFC | 1 (+2 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
+| SOL/USD | 1 (+19 stocktwits) | n/a (no baseline) | +2.9 | +0.50 | flows:1 | 0% | 0.7 |
+| XRP/USD | 1 (+25 stocktwits) | n/a (no baseline) | +5.0 | +0.15 | flows:1, price_level:1 | 0% | 0.7 |
+| QQQ | 17 (+357 stocktwits) | 0.2x | -2.2 | +0.05 | fed:19, macro_data:14, geopolitics:10, earnings:9 | 16% | 0.5 |
 
 ### BTC/USD — most-engaged items, last 24h
-- [polymarket, 210066] Will Satoshi move any Bitcoin in 2026?
-- [polymarket, 131940] Will Bitcoin reach $52,000 December 7-13?
-- [polymarket, 128404] Will Bitcoin reach $90,000 by December 31, 2026?
-- [polymarket, 123635] Will Bitcoin dip to $40,000 by December 31, 2026?
-- [polymarket, 109700] Will Bitcoin dip to $35,000 by December 31, 2026?
-
-### GME — most-engaged items, last 24h
-- [telegram, 248] US SEC proposes changes to Biden-era short selling rules that responded to GameStop issue. $GME|FJ
-- [reddit, 14] GameStop wants to sell 600M new shares to go after eBay. Here's how their last $500M bet went With GameStop filing to sell up to 600M new shares this morning, p
-- [stocktwits, 6] $GME $AMC $QQQ $BTC.X $XRP.X Join Amc Apes, we are on the move!
-- [reddit, 6] The Great Wall Street Inversion: Why Small Bitcoin Savers Buying Under $10K at Fear Index 5 Are Eating Institutional Desks Alive. Wall Street’s favorite myth ju
-- [stocktwits, 5] I&#39;m too old for the games. They try to shake me out every time I&#39;m in a bombass setup. Just look the other way. Why have a tummy ache when someone else 
-
-### ETH/USD — most-engaged items, last 24h
-- [polymarket, 72278] Will the price of Ethereum be above $1,500 on December 13?
-- [polymarket, 65662] Will Ethereum reach $1,500 December 7-13?
-- [telegram, 8990] 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨  163,000 $ETH (235,718,135 USD) transferred from unknown wallet to #Binance Details
-- [telegram, 6910] 🚨 🚨 🚨  37,042 $ETH (53,643,845 USD) transferred from unknown wallet to Coinbase Institutional Details
-- [telegram, 1730] WuBlockchain Weekly: Anthropic and OpenAI Reportedly Find ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc  
-
-### TSLA — most-engaged items, last 24h
-- [telegram, 60500] JUST IN: 🇺🇸 Elon Musk says billionaire Bill Gates is "such an evil liar."  🔴Source: WG News Terminal  @WatcherGuru
-- [telegram, 37100] JUST IN: Elon Musk says there is a "~100%" chance of achieving AGI by 2028.  @WatcherGuru
-- [stocktwits, 23] $AMFN almost time to add more of this American Fusion stock while they are at a discount…😁 sending positive energy to you and yours. Let’s have a great Friday. 
-- [stocktwits, 22] $TSLA $META     110% on TSLA    120% on META    Have a good weekend everyone    Anyone who doesn&#39;t believe in gamma pinning on 0DTE and dealer positioning i
-- [reddit, 12] Wall Street is the reason Bitcoin is as big as it is and Wall Street is going to be the reason it dies. if Bitcoin’s value is really driven by ordinary people w
-
-### MSFT — most-engaged items, last 24h
-- [telegram, 1000] Bill Gates: AI Has Made It Possible to Break Bitcoin's Cryptographic Algorithm  According to interview excerpts released by CNBC, Microsoft co-founder Bill Gate
-- [telegram, 311] Cloudflare CEO Matthew Prince: Added a Cloudflare WAF rule to protect customers against Microsoft's IIS flaw. $MSFT $NET|FJ
-- [telegram, 258] Microsoft released patches for two critical vulnerabilities. $MSFT|FJ
-- [telegram, 254] Microsoft tracks active exploit of two critical vulnerabilities. $MSFT|FJ
-- [stocktwits, 7] $NVDA $SPY $QQQ $ANT $MSFT   Nvidia is going to $500. There will be chop along the way but by 2028 you’ll be extremely happy. To me, this is so obvious.
-
-### VOO — most-engaged items, last 24h
-- [stocktwits, 6] $SPY $DJT $QQQ $VOO $VTI cook calling for 2 to 3 more hikes    &quot;At least two or three more hikes are in order.&quot; Cook
-- [stocktwits, 2] If you invest $120,000 a year into $SPY or $VOO you will become a millionaire in 6-7 years. Why isn’t everyone doing this..
-- [stocktwits, 2] $SPY   Pro Tip:   A high majority of your portfolio should be invested into companies that have little to no debt. Or very cheap debt that makes sense.   &amp; 
-- [reddit, 2] New investor: bought NVDA on the dip, building a VOO/QQQM/VXUS core, and thinking about a quantum ETF (QTUM vs WQTM). Please roast my plan. [removed]
-- [stocktwits, 1] TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future   $TSLA $XLY $VTI $VOO  https://stocktwits.com/n
-
-### DIA — most-engaged items, last 24h
-- [reddit, 38] Oil slides 3% after a rough Thursday for stocks. Does cheaper crude help or just signal growth worries? US stocks had a rough Thursday, with the Dow down 3.13% 
-- [stocktwits, 12] after yesterday&#39;s close I did not see this bounce happening on a friday      the algos/noise/social media def make tape reading harder In 2026      $SPY $QQ
-- [stocktwits, 5] MOC imbalance 🔔    🔴 S&amp;P 500: $2.08B to sell  🔴 Nasdaq 100: $1.09B to sell  🔴 Dow 30: $563M to sell  🔴 Mag 7: $270M to sell    About $3.9B of selling into t
-- [stocktwits, 5] $NFLX $SPY $QQQ $DIA This is MASSIVE HUGE NEWS!
-- [stocktwits, 5] $DIA $SPY $QQQ $IWM     A 4% drop in oil should have the market flying.   That WAR to stop Iran from having a nuke they never had is going to cost every america
-
-### BLK — most-engaged items, last 24h
-- [reddit, 37] More than a week ago I asked who's selling bitcoin to the big buyers. Strategy's situation has changed a lot since. I posted about BlackRock, banks and governme
-- [reddit, 6] The Great Wall Street Inversion: Why Small Bitcoin Savers Buying Under $10K at Fear Index 5 Are Eating Institutional Desks Alive. Wall Street’s favorite myth ju
-- [stocktwits, 3] $ETH.X $BTC.X $SPY $BMNR  According to onchain data BlackRock just flipped the script. In the last 4 trading days: • ETHA (BlackRock Ethereum ETF) → +$200M net 
-- [stocktwits, 3] $BLK $IBIT $BTC.X   7:51 AM Dec 11, 2026   https://x.com/BitcoinMagazine/status/2131371416419442733?a=4O_RJoscw7pV-CMjpXU&amp;s=20
-- [stocktwits, 2] @EconomyEngine $MSTR $BTC.X Let’s put that $197.2M into perspective. Even if accurate, that’s a fraction of the billions held in Bitcoin ETFs. You’re highlighti
+- [polymarket, 119415] Will Bitcoin dip to $35,000 by December 31, 2026?
+- [polymarket, 113654] Will Bitcoin dip to $47,000 on December 12?
+- [polymarket, 100237] Will Satoshi move any Bitcoin by June 30, 2027?
+- [telegram, 92900] 16 years ago today, Satoshi Nakamoto disappeared from the public after posting on the Bitcoin Forum for the last time.  @WatcherGuru
+- [polymarket, 86952] Will Bitcoin dip to $44,000 December 7-13?
 
 ### ORCL — most-engaged items, last 24h
-- [stocktwits, 22] $SPY $BTC.X $ORCL My father passed early this week. My best friend and the most intelligent man I knew to date. I will retire the family in his honor by 2030. M
-- [stocktwits, 7] $SPY $ANT $NVDA $ORCL you’re hiding open weight models in your downloads folder, aren’t you?
-- [stocktwits, 7] $SNDK $MU $NVDA $TSM $INTC   critical days for next week (corrections requested):  1. Monday: ORCL reports earnings AH - extremely critical  2. Tuesday: Produce
-- [stocktwits, 7] $NVDA next few weeks gonna be huge run 🆙 $SNDK $ORCL
-- [stocktwits, 6] $ORCL oracle will set the stage for 2027 $NVDA   Was the last 4 years buildout about to pay off ??????
+- [reddit, 571] Someone dropped $12M on QQQ puts while we are out here buying the fucking dip. I checked the options chain out of curiosity. Almost 27k contracts traded on the 
+- [reddit, 53] ERCOT cleared 344 data centers but still cut 11 GW, so is this a power problem or a money problem cant stop thinking about this one from friday. texas cleared 3
+- [reddit, 40] Oracle and Micron earnings, PPI data set to test fading year-end rally hopes Wall Street’s holiday wish list is getting shorter. Traders are losing faith in a y
+- [stocktwits, 16] $SPY $QQQ     Saturday morning thoughts:    This OPENAI update + a further negative ER report from $ORCL on Monday afternoon could be the match that lights a ma
+- [stocktwits, 8] $NVDA $SPY $QQQ $ORCL   NVDA forecast for Monday  1. Expected intraday low $123–$125 2. Expected intraday high $131–$134 3. Likely closing range $127–$130 4. Be
+
+### RKLB — most-engaged items, last 24h
+- [reddit, 192] $RKLB 100K 0DTE Follow Up Mom    Following up on this post: [https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb\_100k\_0dte\_mother/](https://www.red
+- [stocktwits, 5] nobody listened to what I repeated that please get away from this manipulated stock $INFQ .  even  if it’s super undervalued, the stock price still declines. Th
+- [reddit, 1] $RKLB 100K 0DTE Mom Following up on this post: [https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb\_100k\_0dte\_mother/](https://www.reddit.com/r/wal
+- [reddit, 1] $RKLB 100K 0DTE Follow Up Mom Following up on this post: [https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb\_100k\_0dte\_mother/](https://www.reddit
+- [reddit, 1] $RKLB 100K 0DTE Follow Up Mom **-$50,468.96 Loss, Please** **form an orderly queue and take turns throwing your rotten tomatoes. No pushing, shoving, or cutting
+
+### MSFT — most-engaged items, last 24h
+- [telegram, 427] UK Atomic Energy Authority staff unable to access services including Microsoft email and Teams: FT|FJ
+- [telegram, 368] Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery|FJ
+- [telegram, 348] Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation|FJ
+- [telegram, 345] Microsoft: investigating sign-in errors with Microsoft 365 desktop clients|FJ
+- [stocktwits, 5] $SPY ~ I must say, i am certainly not a fan of “Meet Kevin” as we have different views on the stock market &amp; crypto but to be fair his Youtube “Thumbnail” g
+
+### IREN — most-engaged items, last 24h
+- [stocktwits, 6] $SPY $SOXL $QQQ $NVDA.X $IREN   December’s tax-loss selling could be the final hurdle of the year.  Hundreds of stocks have suffered massive declines, with some
+- [stocktwits, 5] $NVDA $BTC.X $IREN tickets selling out fast for next thursday 🍿🥤🎥  🤩🤩
+- [stocktwits, 4] $NVDA ~ &quot;AI Tech Bros&quot; in 2026. How it started and how it&#39;s currently going in Dec 2026...This weekend is another victory lap for the &quot;AI Inf
+- [stocktwits, 1] $NVDA ~ 🚨  Nvidia (Uncle Jensen’s personal little “Central Bank for AI”) has lost 2.7 trillion dollars in market value since its October 6th, 2026. Shares close
+- [stocktwits, 1] $NBIS. $CRWV $NVDA $IREN $APLD Why Nvidia’s Vera Rubin lease model is a hidden catalyst for neoclouds during rapid RSI:  Wall Street sold off neoclouds on fears
+
+### BAC — most-engaged items, last 24h
+- [telegram, 68500] JUST IN: 🇺🇸 Bank of America says 4 of 10 bear market warning signs are now flashing red.  🔴Source: WG News Terminal   @WatcherGuru
+- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
 
 ### MU — most-engaged items, last 24h
-- [stocktwits, 12] $NVDA and $MU   Stack shares come back in 3 years .  Cheers
-- [stocktwits, 10] Imagine if US ban short selling.   i know they cant and they wont. Cita/Jane are too big and influence every inch of stock market:    $SPY $QQQ $NVDA $TSLA $MU
-- [stocktwits, 9] $NVDA $AMD $MU $SKHY $AVGO     Hope everyone has another great weekend. Don&#39;t get too crazy. I&#39;ll see you folks right back here in 48 hours.    Cheers! 
-- [stocktwits, 9] $MU Slaughters the numbers, guidance and the precept that the old memory as a commodity axiom remains accurate. The true core strength is in its platform agnost
-- [stocktwits, 9] $MU $NVDA $QQQ $SPY $TSLA   I hope US gov bans short selling. But that is the main money maker for big institutions. They are not gonna do it.
+- [reddit, 40] Oracle and Micron earnings, PPI data set to test fading year-end rally hopes Wall Street’s holiday wish list is getting shorter. Traders are losing faith in a y
+- [stocktwits, 18] $NVDA Once the dust settles, and this correction is over with, I should hope we can get back to all time highs as fast as it all came down !!!!    $MU $SOXL $AA
+- [stocktwits, 11] $NVDA $MU $SOXL $AMD $KORU     Will go there sooner then people expects
+- [stocktwits, 11] $NVDA $MU $SOXL $AAPL $BA     Any chance we can just keep going up now next week...    Where&#39;s santa ?
+- [stocktwits, 10] I&#39;m still generally bearish on the broader market, but nothing happens in a straight line. There&#39;s a lot of bad news already priced in with sentiment in
 
-### AAVE/USD — most-engaged items, last 24h
-- [reddit, 1] sUSDS versus Aave V3 USDC on Ethereum [removed]
-- [reddit, 1] sUSDS versus Aave V3 USDC on Ethereum [removed]
-
-### XRP/USD — most-engaged items, last 24h
-- [telegram, 8740] 📉 📉 📉 SBI Holdings faces an estimated $111M unrealized loss on its Evernorth investment after XRP-related share adjustments Read Analysis
-- [telegram, 2120] SBI Faces $111M Unrealized Loss on XRP Treasury Firm Evernorth as Stake Value More Than Halves  Major Japanese financial group SBI Holdings is facing an unreali
-- [stocktwits, 11] $BTC.X $SOL.X $XRP.X $ETH.X  14 moths  falling  -34 RSI  Fear and greed at 4  It’s time
-- [stocktwits, 7] $STRK.X $XRP $BTC.X  🐻s don’t even say anything useful. Just “garbage,” or “going to 0,” lol  That’s how you know they have no idea 🦾🐳
-- [stocktwits, 7] $BTC.X XRP is going to $10 $XRP.X
-
-### GOOGL — most-engaged items, last 24h
-- [telegram, 1930] CoinShares: Bitcoin RSI Falls Below 30 to Lowest Since 2018 as Quantum Fears Look Overdone  CoinShares said Bitcoin’s RSI has fallen below 30 to its lowest leve
-- [reddit, 827] GOOG is The Most Undervalued Stock in the Magnificent Seven I think Google is undervalued at $262. The market is too focused on AI spending and negative near-te
-- [stocktwits, 12] $SPY Whenever I see post of people freaking out when the Market does what Markets do Im always reminded of why its so hard for most people to make money  The on
-- [stocktwits, 8] $NVDA $GOOGL $QQQ $RIVN   Officially out of all positions with a profit. Now all cash. Crazy week.  Remember that ANYTHING CAN HAPPEN.   Take a break when you c
-- [stocktwits, 8] $GOOG $NVDA $IBIT $BTC.X   If u do not buy this dip u will regret it.
-
-### IWM — most-engaged items, last 24h
-- [stocktwits, 9] $SPY $QQQ $IWM -- MARKET LIKELY NEEDS A FEW MORE POPS INTO OVERHEAD SUPPLY TO CLEAR OUT THE LATE LONGS AND PROFIT-TAKERS...CAN&#39;T GET TOO EXCITED ABOUT THIS 
-- [stocktwits, 6] $SPY $QQQ $IWM $TSLA
-- [stocktwits, 6] $IWM $QQQ $SPY   The key to selling options is quite simple most of the time.   When it goes up sell calls for insurance and income.    When it goes down sell p
-- [stocktwits, 5] $QQQ $SPY $IWM $NVDA     Every pop will be shorted, so you can always hedge your long positions with short etfs or PUTS. worth a consideration. Imo
-- [stocktwits, 5] $DIA $SPY $QQQ $IWM     A 4% drop in oil should have the market flying.   That WAR to stop Iran from having a nuke they never had is going to cost every america
-
-### AAPL — most-engaged items, last 24h
-- [reddit, 14] Can I pay with Bitcoin at regular stores? Is there a way to connect any wallet to Apple Pay and spend bitcoin directly?  anyone got any experience with this?
-- [stocktwits, 12] $SPY Whenever I see post of people freaking out when the Market does what Markets do Im always reminded of why its so hard for most people to make money  The on
-- [stocktwits, 6] $NVDA They literally do business with everyone. $AAPL $GOOG
-- [stocktwits, 4] $SPY Passed my Series 65 today SONS.  BOOMSHAKKA.  LONG LIVE THE USA.  LONG LIVE ISRAEL.  GFY DEMOCRATS.  I AM IMMORTAL.  $QQQ $SPCX $NVDA $AAPL
-- [stocktwits, 4] $SPY $AAPL bought more Apple
+### NVDA — most-engaged items, last 24h
+- [reddit, 316] New Strategy: Shorting every company with a Rotating Auditor I’m pivoting my entire strategy... You see an auditor resignation, you buy puts. It’s that simple. 
+- [reddit, 142] Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China
+- [reddit, 64] “When you have 10 state troopers following you for hours, they will give you tickets & arrest you regardless of your innocence.” - Bill Ackman’s 2015 email to V
+- [reddit, 53] ERCOT cleared 344 data centers but still cut 11 GW, so is this a power problem or a money problem cant stop thinking about this one from friday. texas cleared 3
+- [stocktwits, 35] $NVDA $NBIS $SNDK $SOXL major rallying up starting Monday 📈💰🚀
 
 ### AMD — most-engaged items, last 24h
-- [reddit, 67] AMD’s 33% below 600. The intrinsic value of AMD will be far beyond 600. $AMD is literally engineered to exceed 600, by a significant margin.  $META + OpenAI get
-- [stocktwits, 10] $AMD $NVDA $SPCX $TSLA A better visual, it does seem Elon might be reevaluating his $NVDA only relationship.
-- [stocktwits, 9] $NVDA $AMD $MU $SKHY $AVGO     Hope everyone has another great weekend. Don&#39;t get too crazy. I&#39;ll see you folks right back here in 48 hours.    Cheers! 
-- [stocktwits, 9] $MU Slaughters the numbers, guidance and the precept that the old memory as a commodity axiom remains accurate. The true core strength is in its platform agnost
-- [stocktwits, 9] $LAES $AVGO $NVDA $MU $AMD
+- [stocktwits, 11] $NVDA We need to WIN as a NATION! We NEED $NVDA!!!! $ANT $SPCX $AMD $PLTR
+- [stocktwits, 11] $NVDA $MU $SOXL $AMD $KORU     Will go there sooner then people expects
+- [stocktwits, 10] $NVDA Most profitable company in the world has to bounce somewhere.  $MU $AVGO $AMD $TSM
+- [stocktwits, 8] $NVDA $SPY $AMD  “My bullshit made up lines can tell the future that’s why I’m shitposting on Stocktwits instead of chilling in the Caribbean”
+- [stocktwits, 6] $AMD $INTC $NVDA $SPCX  well we know what this means it’s going to fly up this week.
 
-### COST — most-engaged items, last 24h
-- [reddit, 97] Costco's Q1 EPS jumped 25.8% to $5.66, yet over half the gain came from one-time tax and tariff windfalls and free cash flow grew just 2.7% Seeing a $74B-a-quar
-- [stocktwits, 5] $NVDA &quot;bubble&quot; narrative scammed retail out of their shares to these low cheap levels. Meanwhile actual bubbles are in shit like $COST  which has snai
-- [stocktwits, 2] The Great Market Irony: When Safety Becomes Speculation $WMT $NVDA $MU  Also Mentions: $COST $AVGO https://talkmarkets.com/article/the-great-market-irony-when-s
-- [stocktwits, 0] $SPY follow us for more accurate price target $TSLA $AVGO $AMD $COST
+### C — most-engaged items, last 24h
+- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
+- [stocktwits, 2] $BTC.X $IBIT $CLSK $MARA Dear Citibank, we know you have your doubts about the four year cycle as do half the people who even know what it is.  Thank you for re
+
+### COF — most-engaged items, last 24h
+- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
+
+### GM — most-engaged items, last 24h
+- [reddit, 1122] CoreWeave $CRWV to be kicked out of Nasdaq 100 effective December 21 NEW YORK, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Nasdaq(Nasdaq: NDAQ) today announced the result
 
 ### GS — most-engaged items, last 24h
-- [reddit, 14] Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold Title: Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold  Author: Todd Gillespie and
-- [stocktwits, 0] • Goldman Sachs dropped its planned Bitcoin Premium Income ETF, withdrawing SEC amendments in a Dec 10 filing — no shares sold, no plans to proceed, shortly aft
-- [stocktwits, 0] $NVDA One number from $GS&#39;s latest report: net earnings were $5.29 billion in the quarter ended September 30, 2026, up 29.0% from $4.10 billion a year earli
+- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
+- [stocktwits, 1] Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year  $BTC.X $BTCI $GS  https:/
+- [stocktwits, 1] $MSTR $BTC.X  https://www.briefs.co/news/goldman-abandons-new-bitcoin-income-etf-after-buying-its-way/ Don’t let misleading headlines fool you. Goldman Sachs wi
+- [stocktwits, 0] $NVDA The world’s 10 largest asset managers collectively manage nearly $70 TRILLION in assets:  1. BlackRock: $15.50 trillion 2. Vanguard: $13.40 trillion 3. Fi
+
+### INTC — most-engaged items, last 24h
+- [stocktwits, 6] $AMD $INTC $NVDA $SPCX  well we know what this means it’s going to fly up this week.
+- [stocktwits, 5] $NVDA Redditors is really going to hate Nvidia&#39;s new subscription model. $MU $AVGO $INTC $SNDK
+- [stocktwits, 5] $NVDA $MU $AVGO $INTC $SNDK perfect image of what redditors represent
+- [stocktwits, 2] $SPY kutlow who I respect a lot wrote this article!!!!! He believes in free market capitalism the opposite of what trump Does!!! Trump socializes corporations a
+- [reddit, 2] I think the United States will take a 10% stake in NVDA, soon. On Aug 22 uncle Sam took a 9.9% ownership stake in Intel. An excellent decision at a very good pr
+
+### META — most-engaged items, last 24h
+- [stocktwits, 6] $META $NVDA $QQQ $TSLA   Angry bear cub trying to defend its puts  lol
+- [stocktwits, 4] $DJT $SPY   White supremacist Neo Nazi.  (MAGA). DEPORT THEM ALL.  https://www.facebook.com/share/r/19BMaLPKEt/?mibextid=wwXIfr
+- [stocktwits, 3] Up about 57% vs. SPY in nearly 7 weeks, and we&#39;re now all cash. Big tech was a big part of our swing trades. We traded $META $GOOGL $AMZN $MSFT, and $QQQ tr
+- [stocktwits, 3] $NVDA wall  street shorts  took  your  money  they used  Jensen Huang as  a  cover  if you haven’t figured out that you deswerve to  lose  all  your money and  
+- [stocktwits, 3] $NVDA $NVDA Once the dust settles, it will be back above $180 early next year. If we see a flood of bearish posts here, it&#39;s likely a sign that shorts are w
+
+### MS — most-engaged items, last 24h
+- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
+
+### WFC — most-engaged items, last 24h
+- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
+- [stocktwits, 4] $UBER $TSLA  September 4: Wells Fargo has a $130 price target on Tesla.  September 29: Wells Fargo helps arrange $30B in financing for Tesla.  December 11: New 
+- [stocktwits, 3] $BTC.X i would rather have my money all in a bitcoin wallet than boa and jpm and wells fargo
+
+### SOL/USD — most-engaged items, last 24h
+- [telegram, 6850] 📉 📉 📉 Solana DeFi protocol Hylo pauses after exploit burns 9.86 million hyUSD and drains about $5.19 million Read Analysis
+- [stocktwits, 8] $BTC.X for those who dont understand the game. This is low because AI can hack Bitcoin in the Future, says the news. So $BTC liquidates.  Next news that AI just
+- [stocktwits, 7] $BTC.X $ETH.X $DOGE.X $SHIB.X $SOL.X     Crypto bros getting ready for bull run 2027
+- [stocktwits, 6] Let’s gooooooooooooooooooooooooo!!!!  $BTC.X $ETH.X $DOGE.X $SOL.X $LTC.X
+- [stocktwits, 5] Buy the dip and HODL! $300,000 by 2030  Support is rising monthly! 💎🤲  $BTC.X $DOGE.X $ETH.X $LTC.X $SOL.X
+
+### XRP/USD — most-engaged items, last 24h
+- [telegram, 3570] 📉 📉 📉 XRP Falls 78% From Record High as Traders Price in Further Downside Read Analysis
+- [stocktwits, 4] $XRP.X https://x.com/cryptorover/status/2131483735493128564?a=Ib8OUb7SI7ZLE2cIAbI&amp;s=46  $BTC.X
+- [stocktwits, 4] $LTC.X I predict Litecoin to eventually be 1/4 to 1/2 the value of Bitcoin in the near future.   Whether you like it or not $BTC.X $XRP.X ￼
+- [stocktwits, 3] My $XLM.X has been trending way more than my $XRP.X …interesting… buying a wee-bit more of XLM. The wife will thank me later. $BTC.X $ETH.X
+- [stocktwits, 3] $BTC.X Kraken ending Bitcoin Staking.  Looks like not one wants this trash .  What’s next? $SOL.X $ETH.X $XRP.X $USDT.X
+
+### QQQ — most-engaged items, last 24h
+- [polymarket, 225583] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 224737] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 213512] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
+- [polymarket, 169049] Will there be no change in Fed interest rates after the January 2027 meeting?
+- [polymarket, 133738] Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
 
 ### Prediction markets (Polymarket, probability of YES)
-- 1% — Will the Iranian regime fall before 2027?
-- 1% — Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- 74% — Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-- 1% — Will Satoshi move any Bitcoin in 2026?
-- 66% — Iran full airspace closure by December 15, 2026?
-- 90% — Israel x Iran ceasefire continues through December 31?
-- 24% — Will there be no change in Fed interest rates after the January 2027 meeting?
-- 67% — Iran full airspace closure by December 31?
-- 1% — Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
-- 2% — Will Bitcoin reach $52,000 December 7-13?
-- 1% — Will Bitcoin reach $90,000 by December 31, 2026?
-- 28% — Will Bitcoin dip to $40,000 by December 31, 2026?
-- 11% — Will Bitcoin dip to $35,000 by December 31, 2026?
-- 7% — US announces end of Iranian blockade by December 31, 2026?
+- 38% — Iran full airspace closure by December 15, 2026?
 - 1% — Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
-- 2% — Will the U.S. invade Iran before 2027?
-- 0% — Will Bitcoin reach $250,000 by December 31, 2026?
-- 16% — Will Bitcoin reach $57,500 in December?
-- 1% — Will Bitcoin dip to $20,000 by December 31, 2026?
-- 1% — Will Bitcoin reach $100,000 by December 31, 2026?
-- 2% — Will Bitcoin dip to $42,000 December 7-13?
-- 16% — Will the price of Ethereum be above $1,500 on December 13?
-- 70% — Will Bitcoin dip to $45,000 in December?
+- 74% — Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- 1% — Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
+- 44% — Iran full airspace closure by December 31?
+- 24% — Will there be no change in Fed interest rates after the January 2027 meeting?
+- 1% — Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
+- 10% — Will Bitcoin dip to $35,000 by December 31, 2026?
+- 0% — Will Bitcoin dip to $47,000 on December 12?
+- 14% — Will the price of Ethereum be above $1,500 on December 13?
+- 14% — Will Satoshi move any Bitcoin by June 30, 2027?
+- 2% — Will Bitcoin dip to $44,000 December 7-13?
+- 1% — Will Satoshi move any Bitcoin in 2026?
+- 14% — Will Bitcoin dip to $46,000 December 7-13?
+- 86% — US x Iran Effective Ceasefire by November 30?
+- 64% — Will Bitcoin dip to $45,000 by December 31, 2026?
+- 24% — Will Bitcoin dip to $40,000 by December 31, 2026?
+- 1% — US-Iran Final Nuclear Deal by December 31, 2026?
+- 0% — Will Bitcoin dip to $46,000 on December 12?
+- 0% — Will Bitcoin reach $95,000 by December 31, 2026?
+- 0% — Will Bitcoin reach $49,000 on December 12?
+- 0% — Will Bitcoin reach $50,000 on December 12?
+- 97% — Will the price of Bitcoin be above $46,000 on December 13?
 - 0% — Will Bitcoin reach $110,000 by December 31, 2026?
-- 36% — Will Ethereum reach $1,500 December 7-13?
+- 12% — Will Bitcoin reach $50,000 December 7-13?

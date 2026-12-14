@@ -1,177 +1,180 @@
-# Signal brief — 2026-12-13 04:55 UTC
+# Signal brief — 2026-12-14 04:02 UTC
 
 Attention = mentions in the last 24h vs the previous 72h (per source). z24 = sum of hourly z-scores over 24h.
 Tilt = (bullish - bearish) / mentions, from Stocktwits labels and keyword sentiment. Catalysts = tagged headline types.
 
 Mentions and the ratio exclude Stocktwits (its history is too short for a baseline); tilt includes it. geo share = geopolitics share of catalyst tags.
 
-Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 25 symbols with activity, plus held positions.
+Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 27 symbols with activity, plus held positions.
 
 | symbol | 24h mentions | vs prior 72h avg/day | z24 | tilt | catalysts (24h) | geo share | score |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 72 (+949 stocktwits) | 1.0x | +10.5 | +0.24 | flows:8, fed:8, macro_data:7, geopolitics:4 | 13% | 4.5 |
-| ORCL | 7 (+22 stocktwits) | n/a (no baseline) | -0.3 | -0.03 | earnings:7, fed:5, macro_data:2, policy:2 | 0% | 2.1 |
-| RKLB | 4 (+1 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 1.6 |
-| MSFT | 4 (+15 stocktwits) | 0.9x | +10.8 | +0.16 | fed:1, macro_data:1, policy:1 | 0% | 1.5 |
-| IREN | 3 (+6 stocktwits) | n/a (no baseline) | +0.0 | +0.22 | earnings:1, policy:1 | 0% | 1.4 |
-| BAC | 2 (+0 stocktwits) | n/a (no baseline) | +0.0 | -0.50 | - | 0% | 1.1 |
-| MU | 2 (+38 stocktwits) | n/a (no baseline) | +7.2 | +0.23 | fed:2, macro_data:2, earnings:2, geopolitics:1 | 14% | 1.1 |
-| NVDA | 14 (+785 stocktwits) | 0.3x | -7.2 | +0.22 | geopolitics:30, earnings:27, policy:22, fed:12 | 28% | 0.9 |
-| AMD | 1 (+15 stocktwits) | n/a (no baseline) | +3.4 | +0.06 | earnings:1 | 0% | 0.7 |
-| C | 1 (+1 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
-| COF | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
-| GM | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
-| GS | 1 (+3 stocktwits) | n/a (no baseline) | +0.0 | +0.25 | - | 0% | 0.7 |
-| INTC | 1 (+7 stocktwits) | n/a (no baseline) | +0.0 | -0.12 | geopolitics:1 | 100% | 0.7 |
-| META | 1 (+25 stocktwits) | n/a (no baseline) | +6.3 | +0.04 | earnings:2, geopolitics:1 | 33% | 0.7 |
-| MS | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
-| WFC | 1 (+2 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
-| SOL/USD | 1 (+19 stocktwits) | n/a (no baseline) | +2.9 | +0.50 | flows:1 | 0% | 0.7 |
-| XRP/USD | 1 (+25 stocktwits) | n/a (no baseline) | +5.0 | +0.15 | flows:1, price_level:1 | 0% | 0.7 |
-| QQQ | 17 (+357 stocktwits) | 0.2x | -2.2 | +0.05 | fed:19, macro_data:14, geopolitics:10, earnings:9 | 16% | 0.5 |
-
-### BTC/USD — most-engaged items, last 24h
-- [polymarket, 119415] Will Bitcoin dip to $35,000 by December 31, 2026?
-- [polymarket, 113654] Will Bitcoin dip to $47,000 on December 12?
-- [polymarket, 100237] Will Satoshi move any Bitcoin by June 30, 2027?
-- [telegram, 92900] 16 years ago today, Satoshi Nakamoto disappeared from the public after posting on the Bitcoin Forum for the last time.  @WatcherGuru
-- [polymarket, 86952] Will Bitcoin dip to $44,000 December 7-13?
+| ORCL | 4 (+26 stocktwits) | 1.2x | +11.0 | +0.17 | earnings:7, macro_data:6, policy:2, fed:1 | 0% | 1.9 |
+| RKLB | 5 (+0 stocktwits) | n/a (no baseline) | +0.0 | -0.40 | - | 0% | 1.8 |
+| ETH/USD | 7 (+143 stocktwits) | 0.8x | +6.3 | +0.36 | price_level:3, flows:3, macro_data:2, fed:2 | 8% | 1.7 |
+| SOL/USD | 4 (+32 stocktwits) | n/a (no baseline) | +17.3 | +0.36 | price_level:1, earnings:1, fed:1, macro_data:1 | 0% | 1.6 |
+| NVDA | 15 (+1262 stocktwits) | 0.6x | +2.2 | +0.31 | earnings:53, geopolitics:47, policy:25, fed:18 | 27% | 1.6 |
+| HOOD | 3 (+9 stocktwits) | n/a (no baseline) | +0.0 | -0.08 | - | 0% | 1.4 |
+| MU | 3 (+70 stocktwits) | n/a (no baseline) | +10.9 | +0.23 | earnings:14, macro_data:9, policy:2, fed:1 | 4% | 1.4 |
+| BTC/USD | 37 (+1034 stocktwits) | 0.3x | -4.9 | +0.19 | fed:11, earnings:9, flows:9, geopolitics:6 | 12% | 1.2 |
+| AMD | 2 (+27 stocktwits) | n/a (no baseline) | +11.5 | +0.28 | geopolitics:3, earnings:1 | 75% | 1.1 |
+| IREN | 2 (+9 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | policy:2 | 0% | 1.1 |
+| ASTS | 2 (+0 stocktwits) | n/a (no baseline) | +0.0 | -1.00 | - | 0% | 1.1 |
+| SPY | 17 (+1202 stocktwits) | 0.3x | -7.0 | +0.03 | fed:51, macro_data:36, geopolitics:29, earnings:28 | 17% | 0.7 |
+| IWM | 1 (+38 stocktwits) | n/a (no baseline) | +11.9 | +0.03 | fed:6, macro_data:5, earnings:2, geopolitics:1 | 6% | 0.7 |
+| ABBV | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
+| ACN | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | -1.00 | - | 0% | 0.7 |
+| AMZN | 1 (+9 stocktwits) | n/a (no baseline) | +5.3 | +0.30 | - | 0% | 0.7 |
+| AVGO | 1 (+28 stocktwits) | n/a (no baseline) | +9.6 | +0.48 | earnings:3, geopolitics:2, fed:1, macro_data:1 | 25% | 0.7 |
+| COST | 1 (+0 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | - | 0% | 0.7 |
+| SCHW | 1 (+4 stocktwits) | n/a (no baseline) | +0.0 | +0.40 | - | 0% | 0.7 |
+| WMT | 1 (+1 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | geopolitics:1 | 100% | 0.7 |
 
 ### ORCL — most-engaged items, last 24h
-- [reddit, 571] Someone dropped $12M on QQQ puts while we are out here buying the fucking dip. I checked the options chain out of curiosity. Almost 27k contracts traded on the 
-- [reddit, 53] ERCOT cleared 344 data centers but still cut 11 GW, so is this a power problem or a money problem cant stop thinking about this one from friday. texas cleared 3
-- [reddit, 40] Oracle and Micron earnings, PPI data set to test fading year-end rally hopes Wall Street’s holiday wish list is getting shorter. Traders are losing faith in a y
-- [stocktwits, 16] $SPY $QQQ     Saturday morning thoughts:    This OPENAI update + a further negative ER report from $ORCL on Monday afternoon could be the match that lights a ma
-- [stocktwits, 8] $NVDA $SPY $QQQ $ORCL   NVDA forecast for Monday  1. Expected intraday low $123–$125 2. Expected intraday high $131–$134 3. Likely closing range $127–$130 4. Be
+- [stocktwits, 9] $ORCL after hours pump will be 🔥 $NVDA $META
+- [stocktwits, 9] $NVDA Oracle and Micron about to show us why NVDA is gonna be fine. #letsgoooo!! ✌️🤑🚀
+- [stocktwits, 8] whoa   1600 stocks closed at 52 week lows   what a mess   retail seems to be the worst with software and deb ridden tech   https://newsletter.fiscal.ai/p/fishin
+- [stocktwits, 8] $QQQ Nope, not looking good... Tomorrow I think it&#39;s very likely $ORCL has a complete breakdown.
+- [stocktwits, 4] $SPY SoftBank and Oracle CDS is blowing out
 
 ### RKLB — most-engaged items, last 24h
-- [reddit, 192] $RKLB 100K 0DTE Follow Up Mom    Following up on this post: [https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb\_100k\_0dte\_mother/](https://www.red
-- [stocktwits, 5] nobody listened to what I repeated that please get away from this manipulated stock $INFQ .  even  if it’s super undervalued, the stock price still declines. Th
-- [reddit, 1] $RKLB 100K 0DTE Mom Following up on this post: [https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb\_100k\_0dte\_mother/](https://www.reddit.com/r/wal
-- [reddit, 1] $RKLB 100K 0DTE Follow Up Mom Following up on this post: [https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb\_100k\_0dte\_mother/](https://www.reddit
-- [reddit, 1] $RKLB 100K 0DTE Follow Up Mom **-$50,468.96 Loss, Please** **form an orderly queue and take turns throwing your rotten tomatoes. No pushing, shoving, or cutting
+- [reddit, 671] $NVDA 136.5K Yolo Expiring Tomorrow This is the promised sequel "Rise of The Mother Play" after the previous "Fall of The RKLB   Play”  Prequel: [https://www.re
+- [reddit, 191] I invested in stocks across the Neocloud, Space, and Defense sectors, and my portfolio has lost approximately 50% of its value. I invested in several stocks acr
+- [reddit, 1] I invested in stocks across the Neocloud, Space, and Defense sectors, and my portfolio has lost approximately 50% of its value. I invested in several stocks acr
+- [reddit, 1] $NVDA 136.5K Yolo Expiring Tomorrow This is the promised sequel “Rise of The Mother Play” after the previous “Fall of The RKLB Play”  Prequel: https://www.reddi
+- [reddit, 1] $NVDA 136.5K Yolo Expiring Tomorrow This is the promised sequel "Rise of The Mother Play" after the previous "Fall of The RKLB   Play”  Prequel: https://www.red
 
-### MSFT — most-engaged items, last 24h
-- [telegram, 427] UK Atomic Energy Authority staff unable to access services including Microsoft email and Teams: FT|FJ
-- [telegram, 368] Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery|FJ
-- [telegram, 348] Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation|FJ
-- [telegram, 345] Microsoft: investigating sign-in errors with Microsoft 365 desktop clients|FJ
-- [stocktwits, 5] $SPY ~ I must say, i am certainly not a fan of “Meet Kevin” as we have different views on the stock market &amp; crypto but to be fair his Youtube “Thumbnail” g
-
-### IREN — most-engaged items, last 24h
-- [stocktwits, 6] $SPY $SOXL $QQQ $NVDA.X $IREN   December’s tax-loss selling could be the final hurdle of the year.  Hundreds of stocks have suffered massive declines, with some
-- [stocktwits, 5] $NVDA $BTC.X $IREN tickets selling out fast for next thursday 🍿🥤🎥  🤩🤩
-- [stocktwits, 4] $NVDA ~ &quot;AI Tech Bros&quot; in 2026. How it started and how it&#39;s currently going in Dec 2026...This weekend is another victory lap for the &quot;AI Inf
-- [stocktwits, 1] $NVDA ~ 🚨  Nvidia (Uncle Jensen’s personal little “Central Bank for AI”) has lost 2.7 trillion dollars in market value since its October 6th, 2026. Shares close
-- [stocktwits, 1] $NBIS. $CRWV $NVDA $IREN $APLD Why Nvidia’s Vera Rubin lease model is a hidden catalyst for neoclouds during rapid RSI:  Wall Street sold off neoclouds on fears
-
-### BAC — most-engaged items, last 24h
-- [telegram, 68500] JUST IN: 🇺🇸 Bank of America says 4 of 10 bear market warning signs are now flashing red.  🔴Source: WG News Terminal   @WatcherGuru
-- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
-
-### MU — most-engaged items, last 24h
-- [reddit, 40] Oracle and Micron earnings, PPI data set to test fading year-end rally hopes Wall Street’s holiday wish list is getting shorter. Traders are losing faith in a y
-- [stocktwits, 18] $NVDA Once the dust settles, and this correction is over with, I should hope we can get back to all time highs as fast as it all came down !!!!    $MU $SOXL $AA
-- [stocktwits, 11] $NVDA $MU $SOXL $AMD $KORU     Will go there sooner then people expects
-- [stocktwits, 11] $NVDA $MU $SOXL $AAPL $BA     Any chance we can just keep going up now next week...    Where&#39;s santa ?
-- [stocktwits, 10] I&#39;m still generally bearish on the broader market, but nothing happens in a straight line. There&#39;s a lot of bad news already priced in with sentiment in
-
-### NVDA — most-engaged items, last 24h
-- [reddit, 316] New Strategy: Shorting every company with a Rotating Auditor I’m pivoting my entire strategy... You see an auditor resignation, you buy puts. It’s that simple. 
-- [reddit, 142] Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China
-- [reddit, 64] “When you have 10 state troopers following you for hours, they will give you tickets & arrest you regardless of your innocence.” - Bill Ackman’s 2015 email to V
-- [reddit, 53] ERCOT cleared 344 data centers but still cut 11 GW, so is this a power problem or a money problem cant stop thinking about this one from friday. texas cleared 3
-- [stocktwits, 35] $NVDA $NBIS $SNDK $SOXL major rallying up starting Monday 📈💰🚀
-
-### AMD — most-engaged items, last 24h
-- [stocktwits, 11] $NVDA We need to WIN as a NATION! We NEED $NVDA!!!! $ANT $SPCX $AMD $PLTR
-- [stocktwits, 11] $NVDA $MU $SOXL $AMD $KORU     Will go there sooner then people expects
-- [stocktwits, 10] $NVDA Most profitable company in the world has to bounce somewhere.  $MU $AVGO $AMD $TSM
-- [stocktwits, 8] $NVDA $SPY $AMD  “My bullshit made up lines can tell the future that’s why I’m shitposting on Stocktwits instead of chilling in the Caribbean”
-- [stocktwits, 6] $AMD $INTC $NVDA $SPCX  well we know what this means it’s going to fly up this week.
-
-### C — most-engaged items, last 24h
-- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
-- [stocktwits, 2] $BTC.X $IBIT $CLSK $MARA Dear Citibank, we know you have your doubts about the four year cycle as do half the people who even know what it is.  Thank you for re
-
-### COF — most-engaged items, last 24h
-- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
-
-### GM — most-engaged items, last 24h
-- [reddit, 1122] CoreWeave $CRWV to be kicked out of Nasdaq 100 effective December 21 NEW YORK, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Nasdaq(Nasdaq: NDAQ) today announced the result
-
-### GS — most-engaged items, last 24h
-- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
-- [stocktwits, 1] Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year  $BTC.X $BTCI $GS  https:/
-- [stocktwits, 1] $MSTR $BTC.X  https://www.briefs.co/news/goldman-abandons-new-bitcoin-income-etf-after-buying-its-way/ Don’t let misleading headlines fool you. Goldman Sachs wi
-- [stocktwits, 0] $NVDA The world’s 10 largest asset managers collectively manage nearly $70 TRILLION in assets:  1. BlackRock: $15.50 trillion 2. Vanguard: $13.40 trillion 3. Fi
-
-### INTC — most-engaged items, last 24h
-- [stocktwits, 6] $AMD $INTC $NVDA $SPCX  well we know what this means it’s going to fly up this week.
-- [stocktwits, 5] $NVDA Redditors is really going to hate Nvidia&#39;s new subscription model. $MU $AVGO $INTC $SNDK
-- [stocktwits, 5] $NVDA $MU $AVGO $INTC $SNDK perfect image of what redditors represent
-- [stocktwits, 2] $SPY kutlow who I respect a lot wrote this article!!!!! He believes in free market capitalism the opposite of what trump Does!!! Trump socializes corporations a
-- [reddit, 2] I think the United States will take a 10% stake in NVDA, soon. On Aug 22 uncle Sam took a 9.9% ownership stake in Intel. An excellent decision at a very good pr
-
-### META — most-engaged items, last 24h
-- [stocktwits, 6] $META $NVDA $QQQ $TSLA   Angry bear cub trying to defend its puts  lol
-- [stocktwits, 4] $DJT $SPY   White supremacist Neo Nazi.  (MAGA). DEPORT THEM ALL.  https://www.facebook.com/share/r/19BMaLPKEt/?mibextid=wwXIfr
-- [stocktwits, 3] Up about 57% vs. SPY in nearly 7 weeks, and we&#39;re now all cash. Big tech was a big part of our swing trades. We traded $META $GOOGL $AMZN $MSFT, and $QQQ tr
-- [stocktwits, 3] $NVDA wall  street shorts  took  your  money  they used  Jensen Huang as  a  cover  if you haven’t figured out that you deswerve to  lose  all  your money and  
-- [stocktwits, 3] $NVDA $NVDA Once the dust settles, it will be back above $180 early next year. If we see a flood of bearish posts here, it&#39;s likely a sign that shorts are w
-
-### MS — most-engaged items, last 24h
-- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
-
-### WFC — most-engaged items, last 24h
-- [reddit, 1388] Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. **Investors are pulling money out of bank stocks hand over fist.**  The damage 
-- [stocktwits, 4] $UBER $TSLA  September 4: Wells Fargo has a $130 price target on Tesla.  September 29: Wells Fargo helps arrange $30B in financing for Tesla.  December 11: New 
-- [stocktwits, 3] $BTC.X i would rather have my money all in a bitcoin wallet than boa and jpm and wells fargo
+### ETH/USD — most-engaged items, last 24h
+- [polymarket, 83716] Will Ethereum reach $1,500 December 7-13?
+- [telegram, 80000] JUST IN: Vitalik Buterin promises to not sell his $ETH and says Ethereum will survive the "AI cybersecurity apocalypse."  "If Ethereum breaks due to the AI cybe
+- [telegram, 1950] Alliance DAO Co-Founder Qiao Wang Holds ETH for the First Time in Five Years, Sets $8,888 Price Target  Alliance DAO co-founder Qiao Wang said he is holding ETH
+- [telegram, 559] Highlight Clip: Vitalik: A Stable Protocol and an Active Community Are Both Essential  Vitalik: A Stable Protocol and an Active Community Are Both Essential  On
+- [telegram, 319] Spot Bitcoin ETFs Record $571M in Weekly Net Inflows, Ending Six-Week Outflow Streak  From December 7 to 11 (ET), spot Bitcoin ETFs recorded net inflows of $571
 
 ### SOL/USD — most-engaged items, last 24h
-- [telegram, 6850] 📉 📉 📉 Solana DeFi protocol Hylo pauses after exploit burns 9.86 million hyUSD and drains about $5.19 million Read Analysis
-- [stocktwits, 8] $BTC.X for those who dont understand the game. This is low because AI can hack Bitcoin in the Future, says the news. So $BTC liquidates.  Next news that AI just
-- [stocktwits, 7] $BTC.X $ETH.X $DOGE.X $SHIB.X $SOL.X     Crypto bros getting ready for bull run 2027
-- [stocktwits, 6] Let’s gooooooooooooooooooooooooo!!!!  $BTC.X $ETH.X $DOGE.X $SOL.X $LTC.X
-- [stocktwits, 5] Buy the dip and HODL! $300,000 by 2030  Support is rising monthly! 💎🤲  $BTC.X $DOGE.X $ETH.X $LTC.X $SOL.X
+- [telegram, 8340] 📉 📉 📉 Hylo offers 10% bounty after $9.86M Solana exploit drains hyUSD earn pool Read Analysis
+- [stocktwits, 6] 💎🤲  $BTC.X $ETH.X $DOGE.X $SOL.X $LTC.X
+- [stocktwits, 6] Rise and shine bulls!!! We’ve got some crypto move!   Let’s gooooooooooooooooooooooooo!!!  $BTC.X $ETH.X $DOGE.X $SOL.X $LTC.X ￼￼
+- [stocktwits, 6] Let’s gooooooooooooooooooooooooo!!!  $BTC.X $ETH.X $DOGE.X $SOL.X $LTC.X ￼￼
+- [stocktwits, 4] Will you sissies find your ⚾️⚾️  $BTC.X $DOGE.X $ETH.X $LTC.X $SOL.X
 
-### XRP/USD — most-engaged items, last 24h
-- [telegram, 3570] 📉 📉 📉 XRP Falls 78% From Record High as Traders Price in Further Downside Read Analysis
-- [stocktwits, 4] $XRP.X https://x.com/cryptorover/status/2131483735493128564?a=Ib8OUb7SI7ZLE2cIAbI&amp;s=46  $BTC.X
-- [stocktwits, 4] $LTC.X I predict Litecoin to eventually be 1/4 to 1/2 the value of Bitcoin in the near future.   Whether you like it or not $BTC.X $XRP.X ￼
-- [stocktwits, 3] My $XLM.X has been trending way more than my $XRP.X …interesting… buying a wee-bit more of XLM. The wife will thank me later. $BTC.X $ETH.X
-- [stocktwits, 3] $BTC.X Kraken ending Bitcoin Staking.  Looks like not one wants this trash .  What’s next? $SOL.X $ETH.X $XRP.X $USDT.X
+### NVDA — most-engaged items, last 24h
+- [reddit, 1560] Hair Dryers, Fake Server Rooms and a $2.5 Billion Nvidia Smuggling Scheme With Ties to China’s Military
+- [reddit, 671] $NVDA 136.5K Yolo Expiring Tomorrow This is the promised sequel "Rise of The Mother Play" after the previous "Fall of The RKLB   Play”  Prequel: [https://www.re
+- [reddit, 260] AI Needs More Money Than Ever… So Why Are We Bullish Monday? I’m new to this so genuine question: what’s the bull case for Monday?  Anthropic just raised a mass
+- [reddit, 69] Who are the dark horse AI winners nobody's talking about? (No, not NVDA. Your granny already owns NVDA.) 2026 has been a weird year for the AI trade. Hardware p
+- [reddit, 67] Zitron, Doctorow and the other AI skeptics   I've listened to alot of interviews with Zitron, Doctorow and other AI bears lately. And I actually agree with some
 
-### QQQ — most-engaged items, last 24h
-- [polymarket, 225583] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 224737] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 213512] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- [polymarket, 169049] Will there be no change in Fed interest rates after the January 2027 meeting?
-- [polymarket, 133738] Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
+### HOOD — most-engaged items, last 24h
+- [reddit, 22] the long term brokerage options I currently have investments in different places. I have a brokerage through Robinhood and an IRA through Schwab and some CDs el
+- [stocktwits, 4] $BTC.X $MSTR $HOOD   BITCOIN WILL CORRECT TO 20,000 BEFORE July 2027. If I&#39;m wrong I will delete my account.   P.S. I&#39;ve never been so confident in my l
+- [stocktwits, 3] $SPY $NVDA $HOOD $BTC.X $QQQ  Weekend trading is available 🤔
+- [stocktwits, 3] $BTC.X $MSTR $HOOD Should delete now, what are you waiting for?
+- [stocktwits, 3] $BTC.X $MSTR $HOOD   Patience is the key my friend.
+
+### MU — most-engaged items, last 24h
+- [reddit, 22] Broadcom was up 10.6% last week and Nvidia was down 8.1%. Which AI stock do you actually hold? Broadcom, Meta and Micron all closed higher on Dec 11 than on Dec
+- [stocktwits, 15] $NVDA $AMD $MU $AVGO $SMH   SEMI BULLS : Whose ready for a ride 2027? 🔥🚀
+- [stocktwits, 13] $NVDA $AMD $MU $SKHY $AVGO     Futures    7:05PM EST    ~
+- [stocktwits, 13] $BE $NVDA $MU $QQQ $SPY  The market is debating whether AI spending is justified. I’m looking at a much bigger question: what happens if AI dramatically expands
+- [stocktwits, 11] $MU $SNDK $SPY
+
+### BTC/USD — most-engaged items, last 24h
+- [polymarket, 178634] Will Bitcoin dip to $46,000 December 7-13?
+- [polymarket, 144398] Will Bitcoin reach $50,000 December 7-13?
+- [polymarket, 85921] Will Bitcoin dip to $46,000 on December 13?
+- [polymarket, 80106] Will Bitcoin dip to $47,000 on December 13?
+- [polymarket, 78306] Will Satoshi move any Bitcoin in 2026?
+
+### AMD — most-engaged items, last 24h
+- [reddit, 22] Broadcom was up 10.6% last week and Nvidia was down 8.1%. Which AI stock do you actually hold? Broadcom, Meta and Micron all closed higher on Dec 11 than on Dec
+- [stocktwits, 15] $NVDA $AMD $MU $AVGO $SMH   SEMI BULLS : Whose ready for a ride 2027? 🔥🚀
+- [stocktwits, 13] $NVDA $AMD $MU $SKHY $AVGO     Futures    7:05PM EST    ~
+- [stocktwits, 11] $MU $NVDA $SPY $AMD  Ingrish transration preeze?  不错的尝试，中共  (nice try, CCP)
+- [stocktwits, 8] $NVDA $AMD $MU $SKHY $AVGO     And we&#39;re off!    Overnight has officially begun.    Asia coming online in another hour.    8PM EST    ~
+
+### IREN — most-engaged items, last 24h
+- [reddit, 191] I invested in stocks across the Neocloud, Space, and Defense sectors, and my portfolio has lost approximately 50% of its value. I invested in several stocks acr
+- [stocktwits, 15] $NVDA $IREN $APLD the neocloud debt fix nobody&#39;s talking about imo: nvidia lease-to-own  huang told congress dec 10 nvidia will only rent vera rubin to regi
+- [stocktwits, 14] $NBIS $QQQ $IREN $NVDA $CRWV   Bears are over leveraged. Let’s see when the market reverses on them 😆👍
+- [stocktwits, 6] $CRWV $IREN $NVDA $QQQ $SPY thank you for your updates every 4 minutes and 30 seconds.  Looking forward to the next one.
+- [stocktwits, 4] $NVDA this will recover and prevail, neocloud trash like $NBUS $CRWV $IREN will restruct, consolidate or even fail eventually
+
+### ASTS — most-engaged items, last 24h
+- [reddit, 191] I invested in stocks across the Neocloud, Space, and Defense sectors, and my portfolio has lost approximately 50% of its value. I invested in several stocks acr
+- [reddit, 1] I invested in stocks across the Neocloud, Space, and Defense sectors, and my portfolio has lost approximately 50% of its value. I invested in several stocks acr
+
+### SPY — most-engaged items, last 24h
+- [polymarket, 241911] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
+- [polymarket, 163991] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 150194] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 145875] Will there be no change in Fed interest rates after the January 2027 meeting?
+- [polymarket, 119635] Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
+
+### IWM — most-engaged items, last 24h
+- [stocktwits, 15] AI Will Kill Us All !! Do I Even Need to Worry About Socialism, Communism, Multiple Compressions And The Housing Recession?    Time to hoard gold?    Fresh on m
+- [stocktwits, 8] $GLD $IWM $NVDA $QQQ $SPY
+- [stocktwits, 6] $SPY Higher inflation, and 2nd rate hike, $NVDA literally crashed, didn&#39;t hold the gap up after Jensens reinstatement, multiple Mag 7 stocks have earning ga
+- [stocktwits, 6] $SPX $QQQ $IWM     The 10 week rule has been indispensable for 40 years.    https://youtu.be/R7whAfOToY8
+- [stocktwits, 5] $SPY $QQQ $IWM   2018 was an inflation year, a tariff year, a midterm year AND a Trump year  identical setups   One of the best estimates of upcoming price acti
+
+### ABBV — most-engaged items, last 24h
+- [reddit, 1] Viking Therapeutics & Abbvie [removed]
+
+### ACN — most-engaged items, last 24h
+- [reddit, 1] Accenture CEO John Walsh, 62, fired after getting caught having romantic relationship with young female employee. *Another* explosive CEO affair busted as *2026
+
+### AMZN — most-engaged items, last 24h
+- [telegram, 548] Redlands Amazon employees launch Teamsters union drive|FJ
+- [stocktwits, 5] $QQQ $SPY $NVDA $AAPL MSFT TSLA SPCX AMZN GOOGLA META      2 DTE&#39;s     🙃
+- [stocktwits, 4] $NVDA dude history rhymes, sure, but this buildout is completely different from railroads or 2000 dot com bubble.  Back in 2000 companies borrowed tons of junk 
+- [stocktwits, 3] Another way to look at the NYSE new 52-week lows. This chart shows a binary look at the number of new lows, and it indicates stock market stress beginning in ea
+- [stocktwits, 2] $SPY once the robots start replacing everyone in the Amazon warehouse everything is gonna rip
+
+### AVGO — most-engaged items, last 24h
+- [stocktwits, 22] Plays for next week -   I think these are beaten up load now  $SMCI $NVDA $NFLX $AVGO
+- [reddit, 22] Broadcom was up 10.6% last week and Nvidia was down 8.1%. Which AI stock do you actually hold? Broadcom, Meta and Micron all closed higher on Dec 11 than on Dec
+- [stocktwits, 15] $NVDA $AMD $MU $AVGO $SMH   SEMI BULLS : Whose ready for a ride 2027? 🔥🚀
+- [stocktwits, 13] $NVDA $AMD $MU $SKHY $AVGO     Futures    7:05PM EST    ~
+- [stocktwits, 10] $NVDA nobody trying to steal AVGO chips they are not the best in the world NVDA is so I have to put my money on NVDA they are not sending Chinese spies for INTC
+
+### COST — most-engaged items, last 24h
+- [reddit, 62] Are you brave enough to buy Costco LEAPs? **1. Market saturation:** They’ve already locked down 80% of the best suburban spots. Fighting Zipf’s law from here ge
+
+### SCHW — most-engaged items, last 24h
+- [reddit, 22] the long term brokerage options I currently have investments in different places. I have a brokerage through Robinhood and an IRA through Schwab and some CDs el
+- [stocktwits, 3] $SPY why the fuck has Schwab been showing trading all weekend? 😂 I thought it was 23/5 not 24/7?
+- [stocktwits, 2] $NVDA thks fellow stocktwitterer trader schwab on extended trading bingo!!!
+- [stocktwits, 0] $QQQ $SPY how come I can&#39;t trade on Charles Schwab app this hours? Aren&#39;t all thess trading platforms allowed 23/5 trading now?? $NVDA
+- [stocktwits, 0] $NVDA so tell me robin is out they are still trying to get my money by horseback I guess but who do i get to trade with this evening Schwab?, Fidelity?, bank br
+
+### WMT — most-engaged items, last 24h
+- [reddit, 62] Are you brave enough to buy Costco LEAPs? **1. Market saturation:** They’ve already locked down 80% of the best suburban spots. Fighting Zipf’s law from here ge
+- [stocktwits, 6] $NVDA - Lutnick&#39;s likely response to &#39;What about the 879,000 AI chips cleared for sale to China by your Commerce Department&#39;.. --&gt;  &quot;Oh thos
 
 ### Prediction markets (Polymarket, probability of YES)
-- 38% — Iran full airspace closure by December 15, 2026?
-- 1% — Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
-- 74% — Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- 1% — Will the Iranian regime fall before 2027?
+- 10% — Will the Iranian regime fall by June 30, 2027?
 - 1% — Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- 44% — Iran full airspace closure by December 31?
-- 24% — Will there be no change in Fed interest rates after the January 2027 meeting?
+- 1% — Will Bitcoin dip to $46,000 December 7-13?
+- 1% — Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
+- 78% — Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- 22% — Will there be no change in Fed interest rates after the January 2027 meeting?
+- 0% — Will Bitcoin reach $50,000 December 7-13?
+- 99% — Israel x Iran ceasefire continues through December 15?
+- 89% — Israel x Iran ceasefire continues through December 31?
+- 28% — Iran full airspace closure by December 15, 2026?
 - 1% — Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
-- 10% — Will Bitcoin dip to $35,000 by December 31, 2026?
-- 0% — Will Bitcoin dip to $47,000 on December 12?
-- 14% — Will the price of Ethereum be above $1,500 on December 13?
-- 14% — Will Satoshi move any Bitcoin by June 30, 2027?
-- 2% — Will Bitcoin dip to $44,000 December 7-13?
-- 1% — Will Satoshi move any Bitcoin in 2026?
-- 14% — Will Bitcoin dip to $46,000 December 7-13?
-- 86% — US x Iran Effective Ceasefire by November 30?
-- 64% — Will Bitcoin dip to $45,000 by December 31, 2026?
-- 24% — Will Bitcoin dip to $40,000 by December 31, 2026?
-- 1% — US-Iran Final Nuclear Deal by December 31, 2026?
-- 0% — Will Bitcoin dip to $46,000 on December 12?
-- 0% — Will Bitcoin reach $95,000 by December 31, 2026?
-- 0% — Will Bitcoin reach $49,000 on December 12?
-- 0% — Will Bitcoin reach $50,000 on December 12?
-- 97% — Will the price of Bitcoin be above $46,000 on December 13?
+- 1% — Will Bitcoin dip to $46,000 on December 13?
+- 2% — Will Ethereum reach $1,500 December 7-13?
+- 16% — Will Bitcoin dip to $47,000 on December 13?
+- 2% — Will Satoshi move any Bitcoin in 2026?
 - 0% — Will Bitcoin reach $110,000 by December 31, 2026?
-- 12% — Will Bitcoin reach $50,000 December 7-13?
+- 0% — Will Bitcoin dip to $45,000 on December 13?
+- 10% — Will Bitcoin dip to $35,000 by December 31, 2026?
+- 2% — Will Bitcoin dip to $25,000 by December 31, 2026?
+- 1% — Will Bitcoin dip to $44,000 December 7-13?
+- 0% — Will Bitcoin reach $49,000 on December 13?
+- 28% — Iran full airspace closure by December 31?
+- 78% — US x Iran effective ceasefire continues through December 15, 2026?
+- 27% — Will Bitcoin dip to $40,000 by December 31, 2026?

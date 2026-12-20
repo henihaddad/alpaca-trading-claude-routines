@@ -1,105 +1,86 @@
-# Signal brief — 2026-12-20 05:34 UTC
+# Signal brief — 2026-12-20 17:33 UTC
 
 Attention = mentions in the last 24h vs the previous 72h (per source). z24 = sum of hourly z-scores over 24h.
 Tilt = (bullish - bearish) / mentions, from Stocktwits labels and keyword sentiment. Catalysts = tagged headline types.
 
 Mentions and the ratio exclude Stocktwits (its history is too short for a baseline); tilt includes it. geo share = geopolitics share of catalyst tags.
 
-Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 9 symbols with activity, plus held positions.
+Ranked by score = 24h growth vs prior 72h x log(mentions). Showing top 20 of 6 symbols with activity, plus held positions.
 
 | symbol | 24h mentions | vs prior 72h avg/day | z24 | tilt | catalysts (24h) | geo share | score |
 |---|---|---|---|---|---|---|---|
-| BLK | 1 (+2 stocktwits) | n/a (no baseline) | +0.0 | +0.33 | flows:1 | 0% | 0.7 |
-| GS | 1 (+1 stocktwits) | n/a (no baseline) | +0.0 | +0.00 | fed:1 | 0% | 0.7 |
-| BTC/USD | 23 (+787 stocktwits) | 0.2x | -19.4 | +0.26 | flows:8, price_level:7, fed:6, geopolitics:5 | 16% | 0.7 |
-| TSLA | 1 (+144 stocktwits) | 0.3x | +1.6 | +0.16 | earnings:7, geopolitics:4, macro_data:2, policy:1 | 29% | 0.2 |
-| SOL/USD | 1 (+32 stocktwits) | 0.3x | +0.3 | +0.15 | price_level:2 | 0% | 0.2 |
-| COIN | 2 (+24 stocktwits) | 0.2x | -0.8 | +0.04 | flows:1, fed:1, macro_data:1, geopolitics:1 | 25% | 0.2 |
-| ETH/USD | 1 (+136 stocktwits) | 0.1x | -8.8 | +0.26 | price_level:4, flows:3, fed:3, policy:2 | 7% | 0.1 |
-| QQQ | 3 (+365 stocktwits) | 0.0x | -12.5 | -0.01 | earnings:12, fed:10, macro_data:9, geopolitics:8 | 17% | 0.1 |
-| SPY | 3 (+745 stocktwits) | 0.0x | -13.7 | +0.08 | fed:19, geopolitics:18, macro_data:14, earnings:11 | 24% | 0.1 |
+| MSTR | 3 (+100 stocktwits) | n/a (no baseline) | +26.9 | +0.24 | price_level:2, policy:2, flows:2, earnings:1 | 0% | 1.4 |
+| BTC/USD | 23 (+866 stocktwits) | 0.3x | -19.0 | +0.14 | flows:11, price_level:7, policy:3, geopolitics:3 | 10% | 0.9 |
+| SOL/USD | 1 (+26 stocktwits) | n/a (no baseline) | +1.1 | -0.11 | price_level:2 | 0% | 0.7 |
+| MSFT | 1 (+13 stocktwits) | 0.2x | +0.8 | +0.21 | earnings:3, geopolitics:1 | 25% | 0.2 |
+| QQQ | 4 (+341 stocktwits) | 0.1x | -11.0 | -0.01 | macro_data:11, earnings:10, fed:8, geopolitics:8 | 17% | 0.1 |
+| SPY | 4 (+714 stocktwits) | 0.1x | -11.3 | +0.10 | geopolitics:21, macro_data:17, fed:14, earnings:13 | 24% | 0.1 |
 
-### BLK — most-engaged items, last 24h
-- [telegram, 1910] Spot Bitcoin ETFs Record $12.55M in Net Inflows on December 18, Ending Six-Day Outflow Streak  On December 18 (ET), spot Bitcoin ETFs recorded total net inflows
-- [stocktwits, 3] $BTC.X Corporations, BlackRock and Bank asset managers were t h main buyers of all the bitcoin sold in 2026.    Long hold!
-- [stocktwits, 2] $COIN $MSTR $SPY $QQQ  BlackRock and other ETF clients sold $902.3 million worth of $BTC.X this week.😳😳🤷‍♂️🤷‍♂️
-
-### GS — most-engaged items, last 24h
-- [telegram, 5430] 📉 📉 📉 Goldman Sachs raises U.S. recession odds to 20% on Fed tightening, weaker hiring, AI financing risks and rising household debt Read Analysis
-- [stocktwits, 2] $NVDA New reporting reveals a three-tier debt structure for Anthropic’s $17 billion Nvidia chip loan, with Nvidia potentially backstopping up to 25% of losses. 
+### MSTR — most-engaged items, last 24h
+- [telegram, 37300] JUST IN: Michael Saylor says "Bitcoin is secure, and we can all sleep peacefully at night."  "If we pointed the entire energy output of civilization at one of S
+- [telegram, 2470] JUST IN: 🟠 Michael Saylor hints at another Bitcoin announcement tomorrow 👀      "An orange dot for Christmas."  Source: https://x.com/bitcoinmagazine/status/213
+- [telegram, 749] Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as "Satoshi's Armor" Holds  Michael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 mil
+- [stocktwits, 6] $BTC.X $MSTR Where is fucking $50K that has been called for on the most obvious relief bounce for all markets of the year? Bulls should stop posting cartoons an
+- [stocktwits, 5] $BTC.X $MSTR   Why people even attempt to use leverage on low volume weekends is beyond me.
 
 ### BTC/USD — most-engaged items, last 24h
-- [polymarket, 176094] Will Bitcoin dip to $20,000 by December 31, 2026?
-- [polymarket, 158605] Will Bitcoin reach $47,500 in December?
-- [polymarket, 148482] Will Bitcoin dip to $35,000 by December 31, 2026?
-- [polymarket, 99452] Will Bitcoin dip to $5,000 by December 31, 2026?
-- [polymarket, 88727] Will Bitcoin dip to $40,000 by December 31, 2026?
-
-### TSLA — most-engaged items, last 24h
-- [telegram, 53400] JUST IN: Elon Musk's Starlink to begin offering internet speeds of nearly 1,000 Mbps to homes and businesses in 2027.  The upgrade will be powered by next-gener
-- [stocktwits, 20] $SPY $MU $NVDA $ANT $TSLA
-- [stocktwits, 15] $NVDA $TSLA $SPCX Dems take over the house and senate in Jan., 2027 and will proceed to attempt to destroy the two greatest engineering and entrepreneurial geni
-- [stocktwits, 14] $SPY $NVDA $TSLA $ANT     As a ber, lets just say i wont need to worry about capital gains tax for.. the rest of my natural life after this year 🐻
-- [stocktwits, 9] $SPY $QQQ $NVDA $TSLA $BTC.X &gt;&gt;  • (Continued from last post)  We will use that wave of forced buying as exit liquidity to fill our massive short orders.&
+- [polymarket, 132260] Will Bitcoin reach $47,500 in December?
+- [polymarket, 129089] Will Bitcoin dip to $20,000 by December 31, 2026?
+- [polymarket, 94299] Will Bitcoin dip to $35,000 by December 31, 2026?
+- [polymarket, 91289] Will Bitcoin reach $50,000 December 14-20?
+- [polymarket, 80866] Will Bitcoin dip to $42,000 December 14-20?
 
 ### SOL/USD — most-engaged items, last 24h
-- [telegram, 1800] No Memecoin Launched in 2026 Has Reached a $1 Billion Market Cap; 79% of PumpFun Tokens Never Trade Again After Launch Day  According to DWF Labs, as of Novembe
-- [stocktwits, 7] $BTC.X $ETH.X $SOL.X $XRP.X $ZEC.X   Not a good spot to go all-in !  Be smart …  Always pull back …  Always correction…  Always bottom testing…  Always bad news
-- [stocktwits, 6] Buy buy buy! Hold hold hold! Squeeze squeeze squeeze! It’s really that easy!!!   $BTC.X $DOGE.X $ETH.X $LTC.X $SOL.X
+- [telegram, 2560] No Memecoin Launched in 2026 Has Reached a $1 Billion Market Cap; 79% of PumpFun Tokens Never Trade Again After Launch Day  According to DWF Labs, as of Novembe
+- [stocktwits, 6] $SOL.X  $BTC.X    ...   Quantum upgrade happening  faster than we thought  ....
 - [stocktwits, 6] $SOL.X   $BTC.X ... A  fraction of the big names using  Solana Blockchain   ....
-- [stocktwits, 6] $BTC.X let’s gooooooooooooooooooooooo!!!  If bitcoin goes up they all go up, protect the king!  Buy buy buy! Hold hold hold! Squeeze them to the moon 🌙   $DOGE.
+- [stocktwits, 3] 🧭 Crypto Sector Rotation: money&#39;s picking Ethereum over Bitcoin.    ETH is up 7% this week. BTC is down 1%.    What matters 👇    • ETFs: $ETH.X&#39;s first 
+- [stocktwits, 3] 💎🤲 let’s gooooooooooooooooooooo!!!  $BTC.X $DOGE.X $ETH.X $LTC.X $SOL.X
 
-### COIN — most-engaged items, last 24h
-- [telegram, 6990] 🚨 🚨 🚨 🚨 🚨  111,732,358 $USDC (111,748,448 USD) transferred from Coinbase Institutional to #Coinbase Details
-- [telegram, 6950] 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨 🚨  279,152,637 $USDC (279,193,393 USD) transferred from Coinbase Institutional to #Coinbase Details
-- [stocktwits, 10] $SPCX $NVDA $COIN $SNDK   The 4 horsemen.   You are welcome.
-- [stocktwits, 5] $BTC.X Bitcoin will be safer than any bank through $COIN   https://www.dailymail.com/sciencetech/article-16379971/americas-banks-cyberattack-china-russia.html
-- [stocktwits, 4] $SPY $QQQ $HOOD $COIN   Market Makers and Dealers are getting even more aggressive into 2027   Make sure you have a strong team around you.
-
-### ETH/USD — most-engaged items, last 24h
-- [telegram, 1910] Spot Bitcoin ETFs Record $12.55M in Net Inflows on December 18, Ending Six-Day Outflow Streak  On December 18 (ET), spot Bitcoin ETFs recorded total net inflows
-- [stocktwits, 11] People who don’t sell at the winter and the quantum fear  $ETH.X $BTC.X $BMNR
-- [stocktwits, 9] $DOGE.X $BTC.X $ETH.X
-- [stocktwits, 8] $ETH.X $BTC.X  Three White Soldiers - Bullush reversal.
-- [stocktwits, 7] $STRK.X $BTC.X $ETH.X
+### MSFT — most-engaged items, last 24h
+- [telegram, 22900] JUST IN: Microsoft $MSFT CEO Satya Nadella warns AI is creating cybersecurity threats faster than they can be fixed.  "Someone can now send a simple message to 
+- [stocktwits, 10] Is anyone else becoming increasingly concerned about the political headwinds facing tech heading into 2027?  I’ve generally believed that investment decisions s
+- [stocktwits, 10] $ANT $ANTT $ANTY $SPY   ANT and Space X approach market cap of Microsoft and Amazon but there’s basically no revenue and profit in comparison wtf lol
+- [stocktwits, 7] Fundstrat 2027 Outlook:    $SPY $QQQ $MSFT $GOOGL $TSLA
+- [stocktwits, 6] $SPY MSFT C 15JAN27 450.00 @ 7.3     - DECEMBER 16: Alerted at the BOTTOM when MSFT was trading around $419    - DECEMBER 19: MSFT target went far beyond 450  (
 
 ### QQQ — most-engaged items, last 24h
-- [polymarket, 141600] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 112992] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 51615] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- [stocktwits, 16] $SPY  $QQQ  $NVDA   $MU   $SNDK
-- [stocktwits, 15] Three layoffs in two years will test everything you think you know about yourself.  There were stretches where I was smiling at dinner with my wife and boys whi
+- [polymarket, 143355] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 127868] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 36904] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
+- [polymarket, 34586] Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
+- [stocktwits, 26] $SPY  $QQQ  $NVDA   $MU   $SNDK
 
 ### SPY — most-engaged items, last 24h
-- [polymarket, 141600] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 112992] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-- [polymarket, 51615] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- [stocktwits, 105] $SLS $XBI $SPY The smart shorts are already heading for the exits. Those remaining better be extremely careful.  Out of 446 biotech and pharmaceutical companies
-- [stocktwits, 94] $SLS $XBI $SPY This might be the most bullish piece of short interest data I’ve seen in all my years investing in biotech.  Out of 446 biotech and pharmaceutica
+- [polymarket, 143355] Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 127868] Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
+- [polymarket, 36904] Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
+- [polymarket, 34586] Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
+- [stocktwits, 118] $SLS $XBI $SPY The smart shorts are already heading for the exits. Those remaining better be extremely careful.  Out of 446 biotech and pharmaceutical companies
 
 ### Prediction markets (Polymarket, probability of YES)
-- 1% — Will the U.S. invade Iran before 2027?
+- 84% — Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+- 89% — Will Bitcoin reach $47,500 in December?
 - 0% — Will Bitcoin dip to $20,000 by December 31, 2026?
-- 80% — Will Bitcoin reach $47,500 in December?
-- 7% — Will Bitcoin dip to $35,000 by December 31, 2026?
 - 0% — Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?
-- 82% — Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-- 0% — Will Bitcoin dip to $5,000 by December 31, 2026?
-- 25% — Will Bitcoin dip to $40,000 by December 31, 2026?
-- 1% — Will Satoshi move any Bitcoin in 2026?
-- 4% — Will Bitcoin reach $50,000 December 14-20?
-- 1% — Will the price of Bitcoin be above $50,000 on December 20?
-- 2% — Will Bitcoin dip to $42,000 December 14-20?
-- 80% — Israel x Iran ceasefire continues through January 31, 2027?
-- 18% — Will the Iranian regime fall before 2028?
-- 45% — Will Bitcoin dip to $42,500 in December?
-- 28% — Will Bitcoin reach $48,000 December 14-20?
-- 14% — Will Bitcoin dip to $44,000 December 14-20?
-- 98% — Will the price of Bitcoin be above $44,000 on December 20?
-- 1% — Will Bitcoin reach $75,000 by December 31, 2026?
-- 1% — Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
-- 78% — Will Bitcoin dip to $45,000 in December?
-- 1% — Will Bitcoin reach $52,000 December 14-20?
+- 16% — Will the Iranian regime fall before 2028?
 - 0% — Will the Iranian regime fall before 2027?
-- 14% — Will Bitcoin reach $55,000 by December 31, 2026?
-- 4% — Will Bitcoin reach $60,000 by December 31, 2026?
+- 6% — Will Bitcoin dip to $35,000 by December 31, 2026?
+- 3% — Will Bitcoin reach $50,000 December 14-20?
+- 1% — Will Bitcoin dip to $42,000 December 14-20?
+- 34% — Will Bitcoin reach $48,000 December 14-20?
+- 92% — Israel x Iran ceasefire continues through December 31?
+- 5% — Will Bitcoin dip to $44,000 December 14-20?
+- 1% — Will Satoshi move any Bitcoin in 2026?
+- 2% — Will Bitcoin dip to $43,000 on December 20?
+- 1% — Will Bitcoin reach $75,000 by December 31, 2026?
+- 98% — Israel x Iran ceasefire continues through December 21?
+- 82% — Israel x Iran ceasefire continues through January 31, 2027?
+- 1% — Will the U.S. invade Iran before 2027?
+- 22% — Will Bitcoin dip to $40,000 by December 31, 2026?
+- 3% — Will Bitcoin reach $50,000 on December 20?
+- 1% — Will Bitcoin dip to $25,000 by December 31, 2026?
+- 1% — Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?
+- 5% — Will Bitcoin reach $60,000 by December 31, 2026?
+- 41% — Will Bitcoin dip to $42,500 in December?
+- 1% — Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?
